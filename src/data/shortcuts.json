@@ -1,0 +1,3212 @@
+{
+  "meta": {
+    "windows": "11",
+    "source": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+    "published": "2026-12-03",
+    "note": "Descriptions are condensed and rephrased from Microsoft documentation. Shortcuts can vary by app, keyboard layout, language, Windows version, and user settings.",
+    "sources": [
+      "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+      "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility",
+      "https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-record-your-screen-with-xbox-game-bar",
+      "https://support.microsoft.com/en-us/accessibility/windows/magnifier/magnifier-keyboard-shortcuts-and-touch-gestures"
+    ]
+  },
+  "categories": [
+    {
+      "id": "essentials",
+      "label": "Essentials"
+    },
+    {
+      "id": "window-management",
+      "label": "Window Management & Snap"
+    },
+    {
+      "id": "virtual-desktops",
+      "label": "Virtual Desktops"
+    },
+    {
+      "id": "file-explorer",
+      "label": "File Explorer"
+    },
+    {
+      "id": "taskbar-start",
+      "label": "Taskbar & Start"
+    },
+    {
+      "id": "system-settings",
+      "label": "System & Settings"
+    },
+    {
+      "id": "text-editing",
+      "label": "Text Editing"
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility"
+    },
+    {
+      "id": "screenshots-game-bar",
+      "label": "Screenshots & Game Bar"
+    },
+    {
+      "id": "security-power",
+      "label": "Security & Power"
+    }
+  ],
+  "shortcuts": [
+    {
+      "id": "win",
+      "action": "Open or close Start",
+      "keys": [
+        "win"
+      ],
+      "category": "essentials",
+      "description": "Press the Windows key to open the Start menu; press it again to close it.",
+      "context": "Any app",
+      "keywords": [
+        "start",
+        "menu",
+        "windows",
+        "launch"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-esc",
+      "action": "Open Start menu",
+      "keys": [
+        "ctrl",
+        "esc"
+      ],
+      "category": "essentials",
+      "description": "Keyboard equivalent of clicking the Start button.",
+      "context": "Any app",
+      "keywords": [
+        "start",
+        "menu",
+        "windows"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-tab",
+      "action": "Switch between open windows",
+      "keys": [
+        "alt",
+        "tab"
+      ],
+      "category": "essentials",
+      "description": "Opens the window switcher; hold Alt and press Tab repeatedly to cycle through windows.",
+      "context": "Any app",
+      "keywords": [
+        "switch",
+        "app",
+        "window",
+        "task"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-alt-tab",
+      "action": "Show thumbnails of all open apps",
+      "keys": [
+        "ctrl",
+        "alt",
+        "tab"
+      ],
+      "category": "essentials",
+      "description": "Opens the app switcher with thumbnails; use the arrow keys to choose an app.",
+      "context": "Any app",
+      "keywords": [
+        "switch",
+        "app",
+        "thumbnail",
+        "window"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-esc",
+      "action": "Cycle through windows in opening order",
+      "keys": [
+        "alt",
+        "esc"
+      ],
+      "category": "essentials",
+      "description": "Moves to the next window in the order the windows were opened.",
+      "context": "Desktop",
+      "keywords": [
+        "cycle",
+        "window",
+        "order",
+        "switch"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "esc",
+      "action": "Stop or dismiss the current task",
+      "keys": [
+        "esc"
+      ],
+      "category": "essentials",
+      "description": "Cancels the current operation or closes a dialog box.",
+      "context": "Any app",
+      "keywords": [
+        "escape",
+        "cancel",
+        "dialog",
+        "close"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "f5",
+      "action": "Refresh the active window",
+      "keys": [
+        "f5"
+      ],
+      "category": "essentials",
+      "description": "Reloads the current window; Ctrl+R performs the same refresh in many apps.",
+      "context": "Any app",
+      "keywords": [
+        "reload",
+        "refresh",
+        "page",
+        "window"
+      ],
+      "also": "ctrl r",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "f6",
+      "action": "Cycle through elements in a window",
+      "keys": [
+        "f6"
+      ],
+      "category": "essentials",
+      "description": "Moves keyboard focus between panes and other elements in a window or on the desktop.",
+      "context": "Any app",
+      "keywords": [
+        "focus",
+        "navigate",
+        "panes",
+        "elements"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "f10",
+      "action": "Activate the menu bar",
+      "keys": [
+        "f10"
+      ],
+      "category": "essentials",
+      "description": "Opens the menu bar of the active window.",
+      "context": "Any app",
+      "keywords": [
+        "menu",
+        "bar",
+        "activate"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-r",
+      "action": "Open the Run dialog",
+      "keys": [
+        "win",
+        "r"
+      ],
+      "category": "essentials",
+      "description": "Opens the Run box so you can launch apps, folders, or commands.",
+      "context": "Any app",
+      "keywords": [
+        "run",
+        "launch",
+        "command",
+        "execute"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-s",
+      "action": "Open Windows search",
+      "keys": [
+        "win",
+        "s"
+      ],
+      "category": "essentials",
+      "description": "Starts a search across apps, files, settings, and the web.",
+      "context": "Any app",
+      "keywords": [
+        "search",
+        "find",
+        "apps",
+        "files"
+      ],
+      "also": "win q",
+      "notes": "Win+Q also opens Search in Windows 11.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-v",
+      "action": "Open clipboard history",
+      "keys": [
+        "win",
+        "v"
+      ],
+      "category": "essentials",
+      "description": "Shows recently copied items that can be pasted again.",
+      "context": "Any app",
+      "keywords": [
+        "clipboard",
+        "history",
+        "paste",
+        "copy"
+      ],
+      "notes": "Clipboard history is off by default; turn it on in Settings > System > Clipboard.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-shift-layout",
+      "action": "Switch keyboard layout",
+      "keys": [
+        "ctrl",
+        "shift"
+      ],
+      "category": "essentials",
+      "description": "Switches between installed keyboard layouts.",
+      "context": "Any app",
+      "keywords": [
+        "keyboard",
+        "layout",
+        "language",
+        "input"
+      ],
+      "notes": "Only works when more than one keyboard layout is installed.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-space",
+      "action": "Switch forward through input languages",
+      "keys": [
+        "win",
+        "space"
+      ],
+      "category": "essentials",
+      "description": "Cycles forward through the installed input languages and keyboard layouts.",
+      "context": "Any app",
+      "keywords": [
+        "input",
+        "language",
+        "keyboard",
+        "layout",
+        "ime"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-left",
+      "action": "Snap window to the left half",
+      "keys": [
+        "win",
+        "left"
+      ],
+      "category": "window-management",
+      "description": "Snaps the active window to the left side of the screen.",
+      "context": "Any app",
+      "keywords": [
+        "snap",
+        "left",
+        "half",
+        "arrange"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-right",
+      "action": "Snap window to the right half",
+      "keys": [
+        "win",
+        "right"
+      ],
+      "category": "window-management",
+      "description": "Snaps the active window to the right side of the screen.",
+      "context": "Any app",
+      "keywords": [
+        "snap",
+        "right",
+        "half",
+        "arrange"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-up",
+      "action": "Maximize the active window",
+      "keys": [
+        "win",
+        "up"
+      ],
+      "category": "window-management",
+      "description": "Maximizes the active window to fill the screen.",
+      "context": "Any app",
+      "keywords": [
+        "maximize",
+        "full",
+        "screen",
+        "window"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-down",
+      "action": "Minimize the active window",
+      "keys": [
+        "win",
+        "down"
+      ],
+      "category": "window-management",
+      "description": "Removes the active window from the screen and minimizes it to the taskbar.",
+      "context": "Any app",
+      "keywords": [
+        "minimize",
+        "window",
+        "taskbar"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-home",
+      "action": "Minimize or restore all other windows",
+      "keys": [
+        "win",
+        "home"
+      ],
+      "category": "window-management",
+      "description": "Minimizes every window except the active one; pressing again restores them.",
+      "context": "Desktop",
+      "keywords": [
+        "minimize",
+        "restore",
+        "show",
+        "desktop",
+        "windows"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-up",
+      "action": "Stretch window vertically",
+      "keys": [
+        "win",
+        "shift",
+        "up"
+      ],
+      "category": "window-management",
+      "description": "Stretches the active window from the top to the bottom of the screen, keeping its width.",
+      "context": "Any app",
+      "keywords": [
+        "stretch",
+        "vertical",
+        "snap",
+        "maximize"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-down",
+      "action": "Restore a snapped or maximized window",
+      "keys": [
+        "win",
+        "shift",
+        "down"
+      ],
+      "category": "window-management",
+      "description": "Restores a snapped or maximized window to its previous size while keeping its width.",
+      "context": "Any app",
+      "keywords": [
+        "restore",
+        "snap",
+        "maximize",
+        "window"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-left",
+      "action": "Move window to the left monitor",
+      "keys": [
+        "win",
+        "shift",
+        "left"
+      ],
+      "category": "window-management",
+      "description": "Moves the active window to the monitor on the left.",
+      "context": "Any app",
+      "keywords": [
+        "move",
+        "monitor",
+        "display",
+        "multi",
+        "monitor"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-right",
+      "action": "Move window to the right monitor",
+      "keys": [
+        "win",
+        "shift",
+        "right"
+      ],
+      "category": "window-management",
+      "description": "Moves the active window to the monitor on the right.",
+      "context": "Any app",
+      "keywords": [
+        "move",
+        "monitor",
+        "display",
+        "multi",
+        "monitor"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-z",
+      "action": "Open snap layouts",
+      "keys": [
+        "win",
+        "z"
+      ],
+      "category": "window-management",
+      "description": "Opens the Snap layouts picker so you can arrange the active window alongside others.",
+      "context": "Any app",
+      "keywords": [
+        "snap",
+        "layouts",
+        "arrange",
+        "tiles",
+        "multitask"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-alt-up",
+      "action": "Snap to the top half",
+      "keys": [
+        "win",
+        "alt",
+        "up"
+      ],
+      "category": "window-management",
+      "description": "Snaps the active window to the top half of the screen.",
+      "context": "Any app",
+      "keywords": [
+        "snap",
+        "top",
+        "half",
+        "arrange"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-alt-down",
+      "action": "Snap to the bottom half",
+      "keys": [
+        "win",
+        "alt",
+        "down"
+      ],
+      "category": "window-management",
+      "description": "Snaps the active window to the bottom half of the screen.",
+      "context": "Any app",
+      "keywords": [
+        "snap",
+        "bottom",
+        "half",
+        "arrange"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-comma",
+      "action": "Temporarily peek at the desktop",
+      "keys": [
+        "win",
+        "comma"
+      ],
+      "category": "window-management",
+      "description": "Makes open windows transparent so you can briefly see the desktop.",
+      "context": "Desktop",
+      "keywords": [
+        "peek",
+        "desktop",
+        "transparent",
+        "windows"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-space",
+      "action": "Open the window context menu",
+      "keys": [
+        "alt",
+        "space"
+      ],
+      "category": "window-management",
+      "description": "Opens the system menu for the active window, with Restore, Move, Size, and Close commands.",
+      "context": "Any app",
+      "keywords": [
+        "window",
+        "menu",
+        "system",
+        "restore",
+        "move",
+        "close"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-tab",
+      "action": "Open Task View",
+      "keys": [
+        "win",
+        "tab"
+      ],
+      "category": "virtual-desktops",
+      "description": "Opens Task View to see open windows and switch between virtual desktops.",
+      "context": "Desktop",
+      "keywords": [
+        "task",
+        "view",
+        "switch",
+        "windows",
+        "desktops"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-d",
+      "action": "Create a virtual desktop",
+      "keys": [
+        "win",
+        "ctrl",
+        "d"
+      ],
+      "category": "virtual-desktops",
+      "description": "Creates another virtual desktop and switches to it.",
+      "context": "Desktop",
+      "keywords": [
+        "new",
+        "desktop",
+        "create",
+        "virtual"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-left",
+      "action": "Switch to the desktop on the left",
+      "keys": [
+        "win",
+        "ctrl",
+        "left"
+      ],
+      "category": "virtual-desktops",
+      "description": "Switches to the virtual desktop immediately to the left.",
+      "context": "Desktop",
+      "keywords": [
+        "previous",
+        "desktop",
+        "switch",
+        "virtual",
+        "left"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-right",
+      "action": "Switch to the desktop on the right",
+      "keys": [
+        "win",
+        "ctrl",
+        "right"
+      ],
+      "category": "virtual-desktops",
+      "description": "Switches to the virtual desktop immediately to the right.",
+      "context": "Desktop",
+      "keywords": [
+        "next",
+        "desktop",
+        "switch",
+        "virtual",
+        "right"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-f4",
+      "action": "Close the current virtual desktop",
+      "keys": [
+        "win",
+        "ctrl",
+        "f4"
+      ],
+      "category": "virtual-desktops",
+      "description": "Closes the virtual desktop you are currently using, moving its windows to another desktop.",
+      "context": "Desktop",
+      "keywords": [
+        "close",
+        "delete",
+        "desktop",
+        "virtual"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-e",
+      "action": "Open File Explorer",
+      "keys": [
+        "win",
+        "e"
+      ],
+      "category": "file-explorer",
+      "description": "Opens a File Explorer window.",
+      "context": "Any app",
+      "keywords": [
+        "explorer",
+        "files",
+        "folders",
+        "open"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-d",
+      "action": "Select the address bar",
+      "keys": [
+        "alt",
+        "d"
+      ],
+      "category": "file-explorer",
+      "description": "Selects the address bar so you can type a new folder path.",
+      "context": "File Explorer",
+      "keywords": [
+        "address",
+        "bar",
+        "path",
+        "location"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-l",
+      "action": "Focus the address bar",
+      "keys": [
+        "ctrl",
+        "l"
+      ],
+      "category": "file-explorer",
+      "description": "Moves focus to the address bar for entering a path or web address.",
+      "context": "File Explorer",
+      "keywords": [
+        "address",
+        "bar",
+        "path",
+        "location",
+        "focus"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "f4",
+      "action": "Show the address bar list",
+      "keys": [
+        "f4"
+      ],
+      "category": "file-explorer",
+      "description": "Selects the address bar and displays the list of recent locations.",
+      "context": "File Explorer",
+      "keywords": [
+        "address",
+        "bar",
+        "path",
+        "recent",
+        "locations"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-left",
+      "action": "Go to the previous folder",
+      "keys": [
+        "alt",
+        "left"
+      ],
+      "category": "file-explorer",
+      "description": "Navigates back to the folder you last viewed.",
+      "context": "File Explorer",
+      "keywords": [
+        "back",
+        "previous",
+        "folder",
+        "history"
+      ],
+      "also": "backspace",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-right",
+      "action": "Go to the next folder",
+      "keys": [
+        "alt",
+        "right"
+      ],
+      "category": "file-explorer",
+      "description": "Navigates forward to the next folder in your history.",
+      "context": "File Explorer",
+      "keywords": [
+        "forward",
+        "next",
+        "folder",
+        "history"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-up",
+      "action": "Move up one folder level",
+      "keys": [
+        "alt",
+        "up"
+      ],
+      "category": "file-explorer",
+      "description": "Opens the parent folder of the current location.",
+      "context": "File Explorer",
+      "keywords": [
+        "up",
+        "parent",
+        "folder",
+        "level"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-enter",
+      "action": "Show item properties",
+      "keys": [
+        "alt",
+        "enter"
+      ],
+      "category": "file-explorer",
+      "description": "Opens the properties dialog for the selected file or folder.",
+      "context": "File Explorer",
+      "keywords": [
+        "properties",
+        "details",
+        "selected",
+        "item"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-n",
+      "action": "Open a new Explorer window",
+      "keys": [
+        "ctrl",
+        "n"
+      ],
+      "category": "file-explorer",
+      "description": "Opens a new File Explorer window.",
+      "context": "File Explorer",
+      "keywords": [
+        "new",
+        "window",
+        "explorer",
+        "open"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-t",
+      "action": "Open a new Explorer tab",
+      "keys": [
+        "ctrl",
+        "t"
+      ],
+      "category": "file-explorer",
+      "description": "Opens a new tab in File Explorer and switches to it.",
+      "context": "File Explorer",
+      "keywords": [
+        "new",
+        "tab",
+        "explorer"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-w",
+      "action": "Close the active Explorer tab",
+      "keys": [
+        "ctrl",
+        "w"
+      ],
+      "category": "file-explorer",
+      "description": "Closes the current tab, or the whole window if only one tab is open.",
+      "context": "File Explorer",
+      "keywords": [
+        "close",
+        "tab",
+        "window",
+        "explorer"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-tab",
+      "action": "Go to the next Explorer tab",
+      "keys": [
+        "ctrl",
+        "tab"
+      ],
+      "category": "file-explorer",
+      "description": "Switches to the next tab in File Explorer.",
+      "context": "File Explorer",
+      "keywords": [
+        "next",
+        "tab",
+        "switch",
+        "explorer"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-shift-tab",
+      "action": "Go to the previous Explorer tab",
+      "keys": [
+        "ctrl",
+        "shift",
+        "tab"
+      ],
+      "category": "file-explorer",
+      "description": "Switches to the previous tab in File Explorer.",
+      "context": "File Explorer",
+      "keywords": [
+        "previous",
+        "tab",
+        "switch",
+        "explorer"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-shift-n",
+      "action": "Create a new folder",
+      "keys": [
+        "ctrl",
+        "shift",
+        "n"
+      ],
+      "category": "file-explorer",
+      "description": "Creates a new folder in the current location.",
+      "context": "File Explorer",
+      "keywords": [
+        "new",
+        "folder",
+        "create"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-shift-e",
+      "action": "Expand all folders in the tree",
+      "keys": [
+        "ctrl",
+        "shift",
+        "e"
+      ],
+      "category": "file-explorer",
+      "description": "Expands every folder shown in the navigation pane tree.",
+      "context": "File Explorer",
+      "keywords": [
+        "expand",
+        "folders",
+        "navigation",
+        "tree"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-d",
+      "action": "Delete selected item to Recycle Bin",
+      "keys": [
+        "ctrl",
+        "d"
+      ],
+      "category": "file-explorer",
+      "description": "Moves the selected item to the Recycle Bin.",
+      "context": "File Explorer",
+      "keywords": [
+        "delete",
+        "recycle",
+        "bin",
+        "remove"
+      ],
+      "also": "delete",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "shift-delete",
+      "action": "Permanently delete selected item",
+      "keys": [
+        "shift",
+        "delete"
+      ],
+      "category": "file-explorer",
+      "description": "Deletes the selected item without sending it to the Recycle Bin.",
+      "context": "File Explorer",
+      "keywords": [
+        "delete",
+        "permanent",
+        "recycle",
+        "bin"
+      ],
+      "notes": "This cannot be undone through the Recycle Bin.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "f2",
+      "action": "Rename the selected item",
+      "keys": [
+        "f2"
+      ],
+      "category": "file-explorer",
+      "description": "Puts the selected file or folder into rename mode.",
+      "context": "File Explorer",
+      "keywords": [
+        "rename",
+        "file",
+        "folder"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "f3",
+      "action": "Search for a file or folder",
+      "keys": [
+        "f3"
+      ],
+      "category": "file-explorer",
+      "description": "Starts a search in File Explorer.",
+      "context": "File Explorer",
+      "keywords": [
+        "search",
+        "find",
+        "file",
+        "folder"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "f11",
+      "action": "Toggle full-screen Explorer",
+      "keys": [
+        "f11"
+      ],
+      "category": "file-explorer",
+      "description": "Maximizes the active window to full screen or restores it.",
+      "context": "File Explorer",
+      "keywords": [
+        "full",
+        "screen",
+        "maximize",
+        "minimize",
+        "window"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "shift-f10",
+      "action": "Show the item context menu",
+      "keys": [
+        "shift",
+        "f10"
+      ],
+      "category": "file-explorer",
+      "description": "Opens the shortcut menu for the selected item.",
+      "context": "File Explorer",
+      "keywords": [
+        "context",
+        "menu",
+        "right",
+        "click",
+        "selected"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-b",
+      "action": "Focus the notification area",
+      "keys": [
+        "win",
+        "b"
+      ],
+      "category": "taskbar-start",
+      "description": "Moves keyboard focus to the first icon in the taskbar notification area.",
+      "context": "Taskbar",
+      "keywords": [
+        "notification",
+        "area",
+        "tray",
+        "focus",
+        "icons"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-t",
+      "action": "Cycle through taskbar apps",
+      "keys": [
+        "win",
+        "t"
+      ],
+      "category": "taskbar-start",
+      "description": "Moves focus through apps on the taskbar; on multiple monitors it continues across displays.",
+      "context": "Taskbar",
+      "keywords": [
+        "cycle",
+        "taskbar",
+        "apps",
+        "focus"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-t-prev-app",
+      "action": "Move to the previous taskbar app",
+      "keys": [
+        "win",
+        "shift",
+        "t"
+      ],
+      "category": "taskbar-start",
+      "description": "Moves to the previous app on the taskbar, cycling across monitors if present.",
+      "context": "Taskbar",
+      "keywords": [
+        "previous",
+        "app",
+        "taskbar",
+        "cycle"
+      ],
+      "notes": "Microsoft also documents Win+Shift+T for OCR text extraction from a selected area in Windows 11.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-1",
+      "action": "Open the pinned taskbar app",
+      "keys": [
+        "win",
+        "1"
+      ],
+      "category": "taskbar-start",
+      "description": "Opens the app pinned at that position on the taskbar, or switches to it if already running.",
+      "context": "Taskbar",
+      "keywords": [
+        "pinned",
+        "app",
+        "launch",
+        "taskbar",
+        "number"
+      ],
+      "notes": "Use 1 through 9 for the corresponding pinned app position; 0 is also supported.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-1",
+      "action": "Start a new instance of a pinned app",
+      "keys": [
+        "win",
+        "shift",
+        "1"
+      ],
+      "category": "taskbar-start",
+      "description": "Opens a new instance of the app pinned at that taskbar position.",
+      "context": "Taskbar",
+      "keywords": [
+        "new",
+        "instance",
+        "pinned",
+        "app",
+        "taskbar"
+      ],
+      "notes": "Works with taskbar positions 0 through 9.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-1",
+      "action": "Switch to the last active app window",
+      "keys": [
+        "win",
+        "ctrl",
+        "1"
+      ],
+      "category": "taskbar-start",
+      "description": "Switches to the last active window of the app pinned at that taskbar position.",
+      "context": "Taskbar",
+      "keywords": [
+        "last",
+        "active",
+        "window",
+        "app",
+        "taskbar"
+      ],
+      "notes": "Works with taskbar positions 0 through 9.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-alt-1",
+      "action": "Open an app's jump list",
+      "keys": [
+        "win",
+        "alt",
+        "1"
+      ],
+      "category": "taskbar-start",
+      "description": "Opens the jump list for the app pinned at that taskbar position.",
+      "context": "Taskbar",
+      "keywords": [
+        "jump",
+        "list",
+        "pinned",
+        "app",
+        "taskbar"
+      ],
+      "notes": "Works with taskbar positions 0 through 9.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-shift-1",
+      "action": "Open a pinned app as administrator",
+      "keys": [
+        "win",
+        "ctrl",
+        "shift",
+        "1"
+      ],
+      "category": "taskbar-start",
+      "description": "Opens a new administrator instance of the app at that taskbar position.",
+      "context": "Taskbar",
+      "keywords": [
+        "admin",
+        "administrator",
+        "pinned",
+        "app",
+        "taskbar"
+      ],
+      "notes": "Works with taskbar positions 0 through 9.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-alt-enter",
+      "action": "Open taskbar settings",
+      "keys": [
+        "win",
+        "alt",
+        "enter"
+      ],
+      "category": "taskbar-start",
+      "description": "Opens Taskbar settings when a taskbar item has focus.",
+      "context": "Taskbar",
+      "keywords": [
+        "taskbar",
+        "settings",
+        "customize"
+      ],
+      "notes": "Requires focus on a taskbar item.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-a",
+      "action": "Open Action center / Quick Settings",
+      "keys": [
+        "win",
+        "a"
+      ],
+      "category": "taskbar-start",
+      "description": "Opens the Windows 11 Action center with quick settings and notifications.",
+      "context": "Taskbar",
+      "keywords": [
+        "action",
+        "center",
+        "quick",
+        "settings",
+        "notifications"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-n",
+      "action": "Open notification center and calendar",
+      "keys": [
+        "win",
+        "n"
+      ],
+      "category": "taskbar-start",
+      "description": "Opens the notification center and calendar flyout.",
+      "context": "Taskbar",
+      "keywords": [
+        "notifications",
+        "calendar",
+        "news"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-a",
+      "action": "Focus a Windows tip",
+      "keys": [
+        "win",
+        "shift",
+        "a"
+      ],
+      "category": "taskbar-start",
+      "description": "Moves focus to a Windows tip when one is available; pressing again returns focus to the anchored element.",
+      "context": "Desktop",
+      "keywords": [
+        "windows",
+        "tip",
+        "focus",
+        "accessibility"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-v",
+      "action": "Cycle through notifications",
+      "keys": [
+        "win",
+        "shift",
+        "v"
+      ],
+      "category": "taskbar-start",
+      "description": "Moves through the current notifications one at a time.",
+      "context": "Taskbar",
+      "keywords": [
+        "notifications",
+        "cycle",
+        "messages"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-w",
+      "action": "Open Widgets",
+      "keys": [
+        "win",
+        "w"
+      ],
+      "category": "taskbar-start",
+      "description": "Opens the Widgets board.",
+      "context": "Taskbar",
+      "keywords": [
+        "widgets",
+        "news",
+        "weather",
+        "board"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-x",
+      "action": "Open the Quick Link menu",
+      "keys": [
+        "win",
+        "x"
+      ],
+      "category": "taskbar-start",
+      "description": "Opens the same menu as right-clicking the Start button.",
+      "context": "Start menu",
+      "keywords": [
+        "quick",
+        "link",
+        "power",
+        "user",
+        "menu",
+        "start",
+        "right",
+        "click"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-i",
+      "action": "Open Settings",
+      "keys": [
+        "win",
+        "i"
+      ],
+      "category": "system-settings",
+      "description": "Opens the Windows Settings app.",
+      "context": "Any app",
+      "keywords": [
+        "settings",
+        "preferences",
+        "configure"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-k",
+      "action": "Open Cast to connect to a display",
+      "keys": [
+        "win",
+        "k"
+      ],
+      "category": "system-settings",
+      "description": "Opens Cast from Quick Settings to connect to a wireless display or projector.",
+      "context": "Any app",
+      "keywords": [
+        "cast",
+        "display",
+        "projector",
+        "mirror",
+        "screen"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-c",
+      "action": "Open Copilot or Windows search",
+      "keys": [
+        "win",
+        "c"
+      ],
+      "category": "system-settings",
+      "description": "Opens Microsoft Copilot, or Windows Search when Copilot is unavailable or disabled.",
+      "context": "Any app",
+      "keywords": [
+        "copilot",
+        "assistant",
+        "search",
+        "ai"
+      ],
+      "notes": "You can choose what this shortcut does in Settings > Personalization > Text input.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-f",
+      "action": "Open Feedback Hub",
+      "keys": [
+        "win",
+        "f"
+      ],
+      "category": "system-settings",
+      "description": "Opens the Feedback Hub app to send feedback to Microsoft.",
+      "context": "Any app",
+      "keywords": [
+        "feedback",
+        "hub",
+        "bug",
+        "report"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-j",
+      "action": "Open Recall",
+      "keys": [
+        "win",
+        "j"
+      ],
+      "category": "system-settings",
+      "description": "Opens Recall on devices that meet its system requirements.",
+      "context": "Any app",
+      "keywords": [
+        "recall",
+        "timeline",
+        "snapshots",
+        "ai"
+      ],
+      "notes": "Available only on devices that meet the minimum system requirements.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-p",
+      "action": "Choose a presentation display mode",
+      "keys": [
+        "win",
+        "p"
+      ],
+      "category": "system-settings",
+      "description": "Opens project settings to pick how the screen is shared with a second display.",
+      "context": "Any app",
+      "keywords": [
+        "presentation",
+        "project",
+        "display",
+        "monitor",
+        "mode"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-o",
+      "action": "Lock device orientation",
+      "keys": [
+        "win",
+        "o"
+      ],
+      "category": "system-settings",
+      "description": "Locks or unlocks the screen orientation on convertible devices.",
+      "context": "Any app",
+      "keywords": [
+        "orientation",
+        "lock",
+        "rotate",
+        "tablet"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-alt-b",
+      "action": "Toggle high dynamic range (HDR)",
+      "keys": [
+        "win",
+        "alt",
+        "b"
+      ],
+      "category": "system-settings",
+      "description": "Turns HDR on or off.",
+      "context": "Any app",
+      "keywords": [
+        "hdr",
+        "display",
+        "brightness",
+        "color"
+      ],
+      "notes": "Requires an HDR-capable display.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-f",
+      "action": "Search for devices on a network",
+      "keys": [
+        "win",
+        "ctrl",
+        "f"
+      ],
+      "category": "system-settings",
+      "description": "Searches for network devices such as shared PCs or printers.",
+      "context": "Any app",
+      "keywords": [
+        "network",
+        "devices",
+        "search",
+        "find",
+        "printer"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-q",
+      "action": "Open Quick Assist",
+      "keys": [
+        "win",
+        "ctrl",
+        "q"
+      ],
+      "category": "system-settings",
+      "description": "Opens Quick Assist for getting or giving remote help.",
+      "context": "Any app",
+      "keywords": [
+        "quick",
+        "assist",
+        "remote",
+        "help",
+        "support"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-alt-d",
+      "action": "Show or hide the desktop clock",
+      "keys": [
+        "win",
+        "alt",
+        "d"
+      ],
+      "category": "system-settings",
+      "description": "Displays or hides the date and time on the desktop.",
+      "context": "Desktop",
+      "keywords": [
+        "date",
+        "time",
+        "clock",
+        "desktop",
+        "show",
+        "hide"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-v",
+      "action": "Open sound output quick settings",
+      "keys": [
+        "win",
+        "ctrl",
+        "v"
+      ],
+      "category": "system-settings",
+      "description": "Opens the sound output page of Quick Settings with output device, spatial sound, and volume mixer controls.",
+      "context": "Any app",
+      "keywords": [
+        "sound",
+        "audio",
+        "output",
+        "volume",
+        "mixer",
+        "spatial"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "backspace",
+      "action": "Delete the character to the left",
+      "keys": [
+        "backspace"
+      ],
+      "category": "text-editing",
+      "description": "Deletes the character immediately to the left of the cursor.",
+      "context": "Text fields",
+      "keywords": [
+        "delete",
+        "erase",
+        "character",
+        "back"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-backspace",
+      "action": "Delete the previous word",
+      "keys": [
+        "ctrl",
+        "backspace"
+      ],
+      "category": "text-editing",
+      "description": "Deletes the word to the left of the cursor.",
+      "context": "Text fields",
+      "keywords": [
+        "delete",
+        "word",
+        "erase"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "delete",
+      "action": "Delete the character to the right",
+      "keys": [
+        "delete"
+      ],
+      "category": "text-editing",
+      "description": "Deletes the character immediately to the right of the cursor.",
+      "context": "Text fields",
+      "keywords": [
+        "delete",
+        "erase",
+        "character",
+        "forward"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-delete",
+      "action": "Delete the next word",
+      "keys": [
+        "ctrl",
+        "delete"
+      ],
+      "category": "text-editing",
+      "description": "Deletes the word to the right of the cursor.",
+      "context": "Text fields",
+      "keywords": [
+        "delete",
+        "word",
+        "erase",
+        "forward"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-a",
+      "action": "Select all text",
+      "keys": [
+        "ctrl",
+        "a"
+      ],
+      "category": "text-editing",
+      "description": "Selects all text in the current document or field.",
+      "context": "Text fields",
+      "keywords": [
+        "select",
+        "all",
+        "highlight"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-b",
+      "action": "Apply bold formatting",
+      "keys": [
+        "ctrl",
+        "b"
+      ],
+      "category": "text-editing",
+      "description": "Toggles bold formatting for the selected text.",
+      "context": "Text fields",
+      "keywords": [
+        "bold",
+        "format",
+        "text"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-c",
+      "action": "Copy selected text",
+      "keys": [
+        "ctrl",
+        "c"
+      ],
+      "category": "text-editing",
+      "description": "Copies the selected text to the clipboard without removing it.",
+      "context": "Text fields",
+      "keywords": [
+        "copy",
+        "clipboard"
+      ],
+      "also": "ctrl insert",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-x",
+      "action": "Cut selected text",
+      "keys": [
+        "ctrl",
+        "x"
+      ],
+      "category": "text-editing",
+      "description": "Cuts the selected text to the clipboard.",
+      "context": "Text fields",
+      "keywords": [
+        "cut",
+        "clipboard",
+        "remove"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-v",
+      "action": "Paste clipboard contents",
+      "keys": [
+        "ctrl",
+        "v"
+      ],
+      "category": "text-editing",
+      "description": "Pastes the last copied or cut item at the cursor.",
+      "context": "Text fields",
+      "keywords": [
+        "paste",
+        "clipboard",
+        "insert"
+      ],
+      "also": "shift insert",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-shift-v",
+      "action": "Paste as plain text",
+      "keys": [
+        "ctrl",
+        "shift",
+        "v"
+      ],
+      "category": "text-editing",
+      "description": "Pastes clipboard text without the source formatting.",
+      "context": "Text fields",
+      "keywords": [
+        "paste",
+        "plain",
+        "text",
+        "unformatted"
+      ],
+      "notes": "Availability depends on the app.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-z",
+      "action": "Undo the last action",
+      "keys": [
+        "ctrl",
+        "z"
+      ],
+      "category": "text-editing",
+      "description": "Reverses the most recent editing action.",
+      "context": "Text fields",
+      "keywords": [
+        "undo",
+        "revert"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-y",
+      "action": "Redo the last undone action",
+      "keys": [
+        "ctrl",
+        "y"
+      ],
+      "category": "text-editing",
+      "description": "Restores an action that was undone with Ctrl+Z.",
+      "context": "Text fields",
+      "keywords": [
+        "redo",
+        "repeat",
+        "restore"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-f",
+      "action": "Find text",
+      "keys": [
+        "ctrl",
+        "f"
+      ],
+      "category": "text-editing",
+      "description": "Opens the search field to find text in the current document or page.",
+      "context": "Text fields",
+      "keywords": [
+        "find",
+        "search",
+        "text"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-h",
+      "action": "Find and replace text",
+      "keys": [
+        "ctrl",
+        "h"
+      ],
+      "category": "text-editing",
+      "description": "Opens the dialog to search for text and replace it.",
+      "context": "Text fields",
+      "keywords": [
+        "replace",
+        "find",
+        "search"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-i",
+      "action": "Apply italic formatting",
+      "keys": [
+        "ctrl",
+        "i"
+      ],
+      "category": "text-editing",
+      "description": "Toggles italic formatting for the selected text.",
+      "context": "Text fields",
+      "keywords": [
+        "italic",
+        "format",
+        "text"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-u",
+      "action": "Apply underline formatting",
+      "keys": [
+        "ctrl",
+        "u"
+      ],
+      "category": "text-editing",
+      "description": "Toggles underline formatting for the selected text.",
+      "context": "Text fields",
+      "keywords": [
+        "underline",
+        "format",
+        "text"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "home",
+      "action": "Move to the start of the line",
+      "keys": [
+        "home"
+      ],
+      "category": "text-editing",
+      "description": "Moves the cursor backward to the beginning of the current line.",
+      "context": "Text fields",
+      "keywords": [
+        "cursor",
+        "line",
+        "start",
+        "beginning"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "end",
+      "action": "Move to the end of the line",
+      "keys": [
+        "end"
+      ],
+      "category": "text-editing",
+      "description": "Moves the cursor forward to the end of the current line.",
+      "context": "Text fields",
+      "keywords": [
+        "cursor",
+        "line",
+        "end"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-home",
+      "action": "Move to the start of the document",
+      "keys": [
+        "ctrl",
+        "home"
+      ],
+      "category": "text-editing",
+      "description": "Moves the cursor to the very beginning of the document.",
+      "context": "Text fields",
+      "keywords": [
+        "cursor",
+        "document",
+        "start",
+        "beginning",
+        "top"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-end",
+      "action": "Move to the end of the document",
+      "keys": [
+        "ctrl",
+        "end"
+      ],
+      "category": "text-editing",
+      "description": "Moves the cursor to the very end of the document.",
+      "context": "Text fields",
+      "keywords": [
+        "cursor",
+        "document",
+        "end",
+        "bottom"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-left",
+      "action": "Move to the previous word",
+      "keys": [
+        "ctrl",
+        "left"
+      ],
+      "category": "text-editing",
+      "description": "Moves the cursor back to the beginning of the previous word.",
+      "context": "Text fields",
+      "keywords": [
+        "cursor",
+        "word",
+        "left",
+        "previous"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-right",
+      "action": "Move to the next word",
+      "keys": [
+        "ctrl",
+        "right"
+      ],
+      "category": "text-editing",
+      "description": "Moves the cursor forward to the beginning of the next word.",
+      "context": "Text fields",
+      "keywords": [
+        "cursor",
+        "word",
+        "right",
+        "next"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-up",
+      "action": "Move to the previous paragraph",
+      "keys": [
+        "ctrl",
+        "up"
+      ],
+      "category": "text-editing",
+      "description": "Moves the cursor back to the beginning of the previous paragraph.",
+      "context": "Text fields",
+      "keywords": [
+        "cursor",
+        "paragraph",
+        "up",
+        "previous"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-down",
+      "action": "Move to the next paragraph",
+      "keys": [
+        "ctrl",
+        "down"
+      ],
+      "category": "text-editing",
+      "description": "Moves the cursor forward to the beginning of the next paragraph.",
+      "context": "Text fields",
+      "keywords": [
+        "cursor",
+        "paragraph",
+        "down",
+        "next"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "shift-home",
+      "action": "Select to the start of the line",
+      "keys": [
+        "shift",
+        "home"
+      ],
+      "category": "text-editing",
+      "description": "Selects text from the cursor to the beginning of the current line.",
+      "context": "Text fields",
+      "keywords": [
+        "select",
+        "text",
+        "line",
+        "start"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "shift-end",
+      "action": "Select to the end of the line",
+      "keys": [
+        "shift",
+        "end"
+      ],
+      "category": "text-editing",
+      "description": "Selects text from the cursor to the end of the current line.",
+      "context": "Text fields",
+      "keywords": [
+        "select",
+        "text",
+        "line",
+        "end"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "tab",
+      "action": "Indent to the next tab stop",
+      "keys": [
+        "tab"
+      ],
+      "category": "text-editing",
+      "description": "Inserts an indent at the cursor or moves to the next tab stop.",
+      "context": "Text fields",
+      "keywords": [
+        "indent",
+        "tab",
+        "stop",
+        "whitespace"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-c",
+      "action": "Toggle color filters",
+      "keys": [
+        "win",
+        "ctrl",
+        "c"
+      ],
+      "category": "accessibility",
+      "description": "Turns Windows color filters on or off when the feature is enabled in settings.",
+      "context": "Accessibility",
+      "keywords": [
+        "color",
+        "filter",
+        "color",
+        "blind",
+        "vision"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+        "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility"
+      ]
+    },
+    {
+      "id": "win-ctrl-enter",
+      "action": "Open Narrator",
+      "keys": [
+        "win",
+        "ctrl",
+        "enter"
+      ],
+      "category": "accessibility",
+      "description": "Starts the Narrator screen reader.",
+      "context": "Accessibility",
+      "keywords": [
+        "narrator",
+        "screen",
+        "reader",
+        "speech"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-n",
+      "action": "Open Narrator settings",
+      "keys": [
+        "win",
+        "ctrl",
+        "n"
+      ],
+      "category": "accessibility",
+      "description": "Opens the settings page for Narrator.",
+      "context": "Accessibility",
+      "keywords": [
+        "narrator",
+        "settings",
+        "screen",
+        "reader"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility"
+      ]
+    },
+    {
+      "id": "win-ctrl-o",
+      "action": "Open the On-Screen Keyboard",
+      "keys": [
+        "win",
+        "ctrl",
+        "o"
+      ],
+      "category": "accessibility",
+      "description": "Opens the On-Screen Keyboard for typing without a physical keyboard.",
+      "context": "Accessibility",
+      "keywords": [
+        "on",
+        "screen",
+        "keyboard",
+        "touch",
+        "typing"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility"
+      ]
+    },
+    {
+      "id": "win-ctrl-s",
+      "action": "Turn on Windows Speech Recognition",
+      "keys": [
+        "win",
+        "ctrl",
+        "s"
+      ],
+      "category": "accessibility",
+      "description": "Starts Windows Speech Recognition for voice commands.",
+      "context": "Accessibility",
+      "keywords": [
+        "speech",
+        "recognition",
+        "voice",
+        "dictation"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility"
+      ]
+    },
+    {
+      "id": "win-h",
+      "action": "Open voice typing",
+      "keys": [
+        "win",
+        "h"
+      ],
+      "category": "accessibility",
+      "description": "Starts voice dictation in supported apps.",
+      "context": "Any app",
+      "keywords": [
+        "voice",
+        "typing",
+        "dictation",
+        "speech",
+        "text"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+        "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility"
+      ]
+    },
+    {
+      "id": "win-alt-h",
+      "action": "Focus the voice typing keyboard",
+      "keys": [
+        "win",
+        "alt",
+        "h"
+      ],
+      "category": "accessibility",
+      "description": "Moves keyboard focus to the voice typing keyboard when dictation is open.",
+      "context": "Accessibility",
+      "keywords": [
+        "voice",
+        "typing",
+        "keyboard",
+        "focus",
+        "dictation"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+        "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility"
+      ]
+    },
+    {
+      "id": "win-u",
+      "action": "Open Accessibility settings",
+      "keys": [
+        "win",
+        "u"
+      ],
+      "category": "accessibility",
+      "description": "Opens the Accessibility section of Settings.",
+      "context": "Accessibility",
+      "keywords": [
+        "accessibility",
+        "settings",
+        "ease",
+        "of",
+        "access"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+        "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility"
+      ]
+    },
+    {
+      "id": "win-plus",
+      "action": "Zoom in with Magnifier",
+      "keys": [
+        "win",
+        "plus"
+      ],
+      "category": "accessibility",
+      "description": "Turns on Magnifier and increases the magnification level.",
+      "context": "Accessibility",
+      "keywords": [
+        "magnifier",
+        "zoom",
+        "in",
+        "magnify",
+        "vision"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+        "https://support.microsoft.com/en-us/accessibility/windows/magnifier/magnifier-keyboard-shortcuts-and-touch-gestures"
+      ]
+    },
+    {
+      "id": "win-minus",
+      "action": "Zoom out with Magnifier",
+      "keys": [
+        "win",
+        "minus"
+      ],
+      "category": "accessibility",
+      "description": "Decreases the magnification level in Magnifier.",
+      "context": "Accessibility",
+      "keywords": [
+        "magnifier",
+        "zoom",
+        "out",
+        "magnify",
+        "vision"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+        "https://support.microsoft.com/en-us/accessibility/windows/magnifier/magnifier-keyboard-shortcuts-and-touch-gestures"
+      ]
+    },
+    {
+      "id": "win-esc",
+      "action": "Close Magnifier",
+      "keys": [
+        "win",
+        "esc"
+      ],
+      "category": "accessibility",
+      "description": "Turns off Magnifier and restores the normal view.",
+      "context": "Accessibility",
+      "keywords": [
+        "magnifier",
+        "close",
+        "turn",
+        "off"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+        "https://support.microsoft.com/en-us/accessibility/windows/magnifier/magnifier-keyboard-shortcuts-and-touch-gestures"
+      ]
+    },
+    {
+      "id": "ctrl-alt-i",
+      "action": "Invert colors in Magnifier",
+      "keys": [
+        "ctrl",
+        "alt",
+        "i"
+      ],
+      "category": "accessibility",
+      "description": "Inverts screen colors while Magnifier is running, or restores the default colors.",
+      "context": "Accessibility",
+      "keywords": [
+        "magnifier",
+        "invert",
+        "colors",
+        "contrast",
+        "vision"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/magnifier/magnifier-keyboard-shortcuts-and-touch-gestures"
+      ]
+    },
+    {
+      "id": "ctrl-alt-f",
+      "action": "Use Magnifier full-screen view",
+      "keys": [
+        "ctrl",
+        "alt",
+        "f"
+      ],
+      "category": "accessibility",
+      "description": "Switches Magnifier to its full-screen view.",
+      "context": "Accessibility",
+      "keywords": [
+        "magnifier",
+        "full",
+        "screen",
+        "view"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/magnifier/magnifier-keyboard-shortcuts-and-touch-gestures"
+      ]
+    },
+    {
+      "id": "ctrl-alt-d",
+      "action": "Use Magnifier docked view",
+      "keys": [
+        "ctrl",
+        "alt",
+        "d"
+      ],
+      "category": "accessibility",
+      "description": "Switches Magnifier to its docked view.",
+      "context": "Accessibility",
+      "keywords": [
+        "magnifier",
+        "docked",
+        "view"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/magnifier/magnifier-keyboard-shortcuts-and-touch-gestures"
+      ]
+    },
+    {
+      "id": "ctrl-alt-l",
+      "action": "Use Magnifier lens view",
+      "keys": [
+        "ctrl",
+        "alt",
+        "l"
+      ],
+      "category": "accessibility",
+      "description": "Switches Magnifier to its lens view.",
+      "context": "Accessibility",
+      "keywords": [
+        "magnifier",
+        "lens",
+        "view"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/magnifier/magnifier-keyboard-shortcuts-and-touch-gestures"
+      ]
+    },
+    {
+      "id": "alt-shift-prtscn",
+      "action": "Toggle High Contrast",
+      "keys": [
+        "alt",
+        "shift",
+        "prtscn"
+      ],
+      "category": "accessibility",
+      "description": "Turns Windows High Contrast mode on or off.",
+      "context": "Accessibility",
+      "keywords": [
+        "high",
+        "contrast",
+        "theme",
+        "vision",
+        "accessibility"
+      ],
+      "notes": "Documented as Left Alt + Left Shift + Print Screen.",
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility"
+      ]
+    },
+    {
+      "id": "prtscn",
+      "action": "Capture a screen region to the clipboard",
+      "keys": [
+        "prtscn"
+      ],
+      "category": "screenshots-game-bar",
+      "description": "Opens screen snipping so you can select a region and copy the image to the clipboard.",
+      "context": "Any app",
+      "keywords": [
+        "screenshot",
+        "screen",
+        "snip",
+        "capture",
+        "clipboard"
+      ],
+      "notes": "This default behavior can be changed in Settings > Accessibility > Keyboard.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-prtscn",
+      "action": "Capture the active window",
+      "keys": [
+        "alt",
+        "prtscn"
+      ],
+      "category": "screenshots-game-bar",
+      "description": "Copies a screenshot of the active window to the clipboard.",
+      "context": "Any app",
+      "keywords": [
+        "screenshot",
+        "active",
+        "window",
+        "clipboard",
+        "capture"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-prtscn",
+      "action": "Save a full-screen screenshot",
+      "keys": [
+        "win",
+        "prtscn"
+      ],
+      "category": "screenshots-game-bar",
+      "description": "Captures the whole screen and saves it as a file in Pictures > Screenshots.",
+      "context": "Any app",
+      "keywords": [
+        "screenshot",
+        "full",
+        "screen",
+        "save",
+        "picture"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-s",
+      "action": "Capture a screen region",
+      "keys": [
+        "win",
+        "shift",
+        "s"
+      ],
+      "category": "screenshots-game-bar",
+      "description": "Opens screen snipping to capture a region to the clipboard for editing in Snipping Tool.",
+      "context": "Any app",
+      "keywords": [
+        "screenshot",
+        "snipping",
+        "tool",
+        "region",
+        "clipboard"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-r",
+      "action": "Record a screen region",
+      "keys": [
+        "win",
+        "shift",
+        "r"
+      ],
+      "category": "screenshots-game-bar",
+      "description": "Selects a region to record as a video, which opens in Snipping Tool and saves as an MP4.",
+      "context": "Any app",
+      "keywords": [
+        "screen",
+        "recording",
+        "video",
+        "region",
+        "snipping"
+      ],
+      "notes": "Recordings are saved by default to Videos > Screen Recordings.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-t-ocr",
+      "action": "Extract text from a selected area",
+      "keys": [
+        "win",
+        "shift",
+        "t"
+      ],
+      "category": "screenshots-game-bar",
+      "description": "Uses OCR through Snipping Tool to copy text from a region of the screen.",
+      "context": "Any app",
+      "keywords": [
+        "ocr",
+        "text",
+        "extraction",
+        "snipping",
+        "copy"
+      ],
+      "notes": "Microsoft also documents Win+Shift+T for moving to the previous taskbar app.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-g",
+      "action": "Open Game Bar",
+      "keys": [
+        "win",
+        "g"
+      ],
+      "category": "screenshots-game-bar",
+      "description": "Opens the Xbox Game Bar overlay for recording, screenshots, and gaming widgets.",
+      "context": "Game Bar",
+      "keywords": [
+        "game",
+        "bar",
+        "overlay",
+        "xbox",
+        "gaming"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+        "https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-record-your-screen-with-xbox-game-bar"
+      ]
+    },
+    {
+      "id": "win-alt-r",
+      "action": "Start or stop Game Bar recording",
+      "keys": [
+        "win",
+        "alt",
+        "r"
+      ],
+      "category": "screenshots-game-bar",
+      "description": "Starts a game clip recording; press again to stop and save it.",
+      "context": "Game Bar",
+      "keywords": [
+        "game",
+        "bar",
+        "record",
+        "clip",
+        "video",
+        "capture"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-record-your-screen-with-xbox-game-bar"
+      ]
+    },
+    {
+      "id": "win-alt-m",
+      "action": "Toggle microphone in Game Bar",
+      "keys": [
+        "win",
+        "alt",
+        "m"
+      ],
+      "category": "screenshots-game-bar",
+      "description": "Mutes or unmutes the microphone during a Game Bar recording.",
+      "context": "Game Bar",
+      "keywords": [
+        "microphone",
+        "mute",
+        "game",
+        "bar",
+        "recording",
+        "audio"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-record-your-screen-with-xbox-game-bar"
+      ]
+    },
+    {
+      "id": "win-alt-prtscn",
+      "action": "Save a game screenshot",
+      "keys": [
+        "win",
+        "alt",
+        "prtscn"
+      ],
+      "category": "screenshots-game-bar",
+      "description": "Captures a screenshot of the game or app and saves it as a PNG in the Captures folder.",
+      "context": "Game Bar",
+      "keywords": [
+        "game",
+        "bar",
+        "screenshot",
+        "capture",
+        "png",
+        "saves"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-record-your-screen-with-xbox-game-bar"
+      ]
+    },
+    {
+      "id": "ctrl-alt-del",
+      "action": "Open the security screen",
+      "keys": [
+        "ctrl",
+        "alt",
+        "delete"
+      ],
+      "category": "security-power",
+      "description": "Opens the security screen to lock the PC, switch users, sign out, change a password, or open Task Manager.",
+      "context": "Any app",
+      "keywords": [
+        "security",
+        "lock",
+        "sign",
+        "out",
+        "task",
+        "manager",
+        "password"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-f4",
+      "action": "Close the active window",
+      "keys": [
+        "alt",
+        "f4"
+      ],
+      "category": "security-power",
+      "description": "Closes the active window; if no windows are open, prompts you to shut down.",
+      "context": "Any app",
+      "keywords": [
+        "close",
+        "window",
+        "quit",
+        "exit",
+        "shutdown"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-l",
+      "action": "Lock the computer",
+      "keys": [
+        "win",
+        "l"
+      ],
+      "category": "security-power",
+      "description": "Locks the PC and returns to the sign-in screen.",
+      "context": "Any app",
+      "keywords": [
+        "lock",
+        "pc",
+        "sign",
+        "in",
+        "security"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "alt-f8",
+      "action": "Show the password on the sign-in screen",
+      "keys": [
+        "alt",
+        "f8"
+      ],
+      "category": "security-power",
+      "description": "Reveals the password you typed on the sign-in screen.",
+      "context": "Sign-in screen",
+      "keywords": [
+        "password",
+        "show",
+        "reveal",
+        "sign",
+        "in",
+        "login"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "ctrl-shift-esc",
+      "action": "Open Task Manager",
+      "keys": [
+        "ctrl",
+        "shift",
+        "esc"
+      ],
+      "category": "security-power",
+      "description": "Opens Task Manager directly.",
+      "context": "Any app",
+      "keywords": [
+        "task",
+        "manager",
+        "processes",
+        "startup",
+        "performance"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-pause",
+      "action": "Open System > About in Settings",
+      "keys": [
+        "win",
+        "pause"
+      ],
+      "category": "security-power",
+      "description": "Opens the Settings app to System > About with PC and Windows version details.",
+      "context": "Any app",
+      "keywords": [
+        "about",
+        "system",
+        "information",
+        "version",
+        "pc",
+        "settings"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-d",
+      "action": "Show or hide the desktop",
+      "keys": [
+        "win",
+        "d"
+      ],
+      "category": "window-management",
+      "description": "Temporarily shows or hides the desktop, minimizing and restoring open windows.",
+      "context": "Desktop",
+      "keywords": [
+        "desktop",
+        "show",
+        "hide",
+        "minimize"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-m",
+      "action": "Minimize all windows",
+      "keys": [
+        "win",
+        "m"
+      ],
+      "category": "window-management",
+      "description": "Minimizes every open window.",
+      "context": "Desktop",
+      "keywords": [
+        "minimize",
+        "all",
+        "windows"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-m",
+      "action": "Restore minimized windows",
+      "keys": [
+        "win",
+        "shift",
+        "m"
+      ],
+      "category": "window-management",
+      "description": "Restores windows that were minimized with Win+M.",
+      "context": "Desktop",
+      "keywords": [
+        "restore",
+        "minimized",
+        "windows"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-enter",
+      "action": "Make the active app full screen",
+      "keys": [
+        "win",
+        "shift",
+        "enter"
+      ],
+      "category": "window-management",
+      "description": "Switches the active Universal Windows Platform (UWP) app to full screen.",
+      "context": "Any app",
+      "keywords": [
+        "fullscreen",
+        "full",
+        "screen",
+        "uwp"
+      ],
+      "notes": "Applies to Universal Windows Platform (UWP) apps.",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-period",
+      "action": "Open the emoji panel",
+      "keys": [
+        "win",
+        "period"
+      ],
+      "category": "system-settings",
+      "description": "Opens the emoji panel for inserting emoji, symbols, and special characters.",
+      "context": "Any app",
+      "keywords": [
+        "emoji",
+        "symbols",
+        "characters",
+        "panel"
+      ],
+      "also": "win semicolon",
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-alt-k",
+      "action": "Mute or unmute the microphone",
+      "keys": [
+        "win",
+        "alt",
+        "k"
+      ],
+      "category": "system-settings",
+      "description": "Mutes or unmutes the microphone in supported apps.",
+      "context": "Supported apps",
+      "keywords": [
+        "mute",
+        "microphone",
+        "audio",
+        "voice"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-shift-b",
+      "action": "Wake the device when the screen is blank",
+      "keys": [
+        "win",
+        "ctrl",
+        "shift",
+        "b"
+      ],
+      "category": "security-power",
+      "description": "Wakes the device when the display is blank or black.",
+      "context": "Any app",
+      "keywords": [
+        "wake",
+        "blank",
+        "screen",
+        "display"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-ctrl-space",
+      "action": "Change to a previously selected input option",
+      "keys": [
+        "win",
+        "ctrl",
+        "space"
+      ],
+      "category": "system-settings",
+      "description": "Switches back to the previously selected input method or keyboard layout.",
+      "context": "Any app",
+      "keywords": [
+        "input",
+        "keyboard",
+        "language",
+        "layout"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "win-shift-space",
+      "action": "Switch backward through input languages",
+      "keys": [
+        "win",
+        "shift",
+        "space"
+      ],
+      "category": "system-settings",
+      "description": "Cycles backward through installed input languages and keyboard layouts.",
+      "context": "Any app",
+      "keywords": [
+        "input",
+        "keyboard",
+        "language",
+        "layout",
+        "backward"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "settings-tab",
+      "action": "Cycle forward through Settings regions",
+      "keys": [
+        "tab"
+      ],
+      "category": "system-settings",
+      "description": "Moves focus forward through the regions of the Settings app.",
+      "context": "Settings",
+      "keywords": [
+        "settings",
+        "tab",
+        "navigation",
+        "region",
+        "focus"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "settings-shift-tab",
+      "action": "Cycle backward through Settings regions",
+      "keys": [
+        "shift",
+        "tab"
+      ],
+      "category": "system-settings",
+      "description": "Moves focus backward through the regions of the Settings app.",
+      "context": "Settings",
+      "keywords": [
+        "settings",
+        "tab",
+        "navigation",
+        "region",
+        "focus",
+        "backward"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "settings-backspace",
+      "action": "Navigate backward in Settings",
+      "keys": [
+        "backspace"
+      ],
+      "category": "system-settings",
+      "description": "Returns to the previous page in the Settings app.",
+      "context": "Settings",
+      "keywords": [
+        "settings",
+        "back",
+        "navigation",
+        "previous"
+      ],
+      "sources": [
+        "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    }
+  ]
+}
