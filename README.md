@@ -2,6 +2,8 @@
 
 A small cross-browser extension for quickly looking up Windows 11 keyboard shortcuts.
 
+![Win Keys reference view showing FancyZones results and the PowerToys toggle](docs/images/win-keys-reference.png)
+
 - **Toolbar popup** with an autofocused search box and a random shortcut card every time it opens.
 - **Expand to tab** for a roomier, multi-column full reference.
 - Search by action, description, app context, keyword, category, key symbol (`⊞`, `←`) or key name (`win`, `ctrl`, `left`).
