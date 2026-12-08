@@ -2,8 +2,8 @@ import { browser } from 'wxt/browser';
 import type { Category, Shortcut, ShortcutData } from '../types';
 import { isModifierKey, labelForKey, labelForKeyCombo } from './keyboard';
 import { pickRandomShortcut } from './random';
-import { createShortcutSearch } from './search';
-import { getLastRandomId, setLastRandomId } from './storage';
+import { createShortcutSearch, filterShortcuts } from './search';
+import { getLastRandomId, getShowPowerToys, setLastRandomId, setShowPowerToys } from './storage';
 
 interface MountOptions {
   mode: 'popup' | 'reference';
@@ -47,7 +47,9 @@ async function copyText(text: string): Promise<void> {
 }
 
 export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOptions): void {
-  const search = createShortcutSearch(data);
+  let showPowerToys = true;
+  let visibleData = data;
+  let search = createShortcutSearch(visibleData);
   let query = options.initialQuery ?? '';
   let category: Category | 'all' = 'all';
   let results: Shortcut[] = [];
@@ -68,6 +70,17 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
   brand.append(brandMark, brandText);
 
   const headerActions = element('div', 'header-actions');
+  const powerToysToggle = element('label', 'pt-toggle');
+  powerToysToggle.title = 'Show Microsoft PowerToys shortcuts';
+  const powerToysLabel = element('span', 'pt-toggle-label', 'PowerToys');
+  const powerToysInput = element('input', 'pt-toggle-input');
+  powerToysInput.type = 'checkbox';
+  powerToysInput.id = 'show-powertoys';
+  powerToysInput.checked = showPowerToys;
+  powerToysInput.setAttribute('aria-label', 'Show PowerToys shortcuts');
+  powerToysToggle.append(powerToysLabel, powerToysInput);
+  headerActions.append(powerToysToggle);
+
   if (options.mode === 'popup') {
     const expand = element('button', 'expand-btn', 'Expand ⤢');
     expand.type = 'button';
@@ -134,13 +147,8 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
   resultsList.setAttribute('aria-label', 'Shortcuts');
 
   const footer = element('footer', 'app-footer');
-  footer.append(
-    element(
-      'span',
-      undefined,
-      `${data.shortcuts.length} shortcuts · Windows ${data.meta.windows}`,
-    ),
-  );
+  const footerCount = element('span');
+  footer.append(footerCount);
   const sourceLink = element('a', undefined, 'Microsoft reference ↗');
   sourceLink.href = data.meta.source;
   sourceLink.target = '_blank';
@@ -171,6 +179,7 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
   const randomDesc = byId<HTMLDivElement>('random-desc');
   const reroll = byId<HTMLButtonElement>('reroll');
   const toast = byId<HTMLDivElement>('toast');
+  const showPowerToysInput = powerToysInput;
   input.value = query;
   clear.hidden = query.length === 0;
 
@@ -182,18 +191,25 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
     toastTimer = setTimeout(() => toast.classList.remove('visible'), 1300);
   }
 
+  function descriptionNodes(shortcut: Shortcut): Node[] {
+    const nodes: Node[] = [];
+    if (shortcut.app) {
+      nodes.push(element('span', 'app-label', `${shortcut.app} · `));
+    }
+    nodes.push(element('span', 'context-label', `${shortcut.context} · `));
+    nodes.push(document.createTextNode(shortcut.description));
+    return nodes;
+  }
+
   function renderRandom(): void {
     if (!currentRandom) return;
     randomKeys.replaceChildren(keycaps(currentRandom.keys));
     randomAction.replaceChildren(document.createTextNode(currentRandom.action));
-    randomDesc.replaceChildren(
-      element('span', 'context-label', `${currentRandom.context} · `),
-      document.createTextNode(currentRandom.description),
-    );
+    randomDesc.replaceChildren(...descriptionNodes(currentRandom));
   }
 
   async function chooseRandom(previousId?: string): Promise<void> {
-    const chosen = pickRandomShortcut(data.shortcuts, previousId);
+    const chosen = pickRandomShortcut(visibleData.shortcuts, previousId);
     if (!chosen) return;
     currentRandom = chosen;
     renderRandom();
@@ -214,10 +230,7 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
     const copy = element('div', 'result-copy');
     const action = element('div', 'result-action', shortcut.action);
     const description = element('div', 'result-desc');
-    description.append(
-      element('span', 'context-label', `${shortcut.context} · `),
-      document.createTextNode(shortcut.description),
-    );
+    description.append(...descriptionNodes(shortcut));
     copy.append(action, description);
 
     row.append(keys, copy, element('span', 'copy-icon', '⧉'));
@@ -274,7 +287,7 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
     all.type = 'button';
     all.dataset.category = 'all';
     chips.append(all);
-    for (const info of data.categories) {
+    for (const info of visibleData.categories) {
       const chip = element('button', 'chip', info.label);
       chip.type = 'button';
       chip.dataset.category = info.id;
@@ -289,6 +302,23 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
       chip.classList.toggle('is-active', active);
       chip.setAttribute('aria-selected', String(active));
     });
+  }
+
+  function updateFooter(): void {
+    footerCount.textContent = `${visibleData.shortcuts.length} shortcuts · Windows ${data.meta.windows}`;
+  }
+
+  function applyVisibility(): void {
+    visibleData = filterShortcuts(data, showPowerToys);
+    search = createShortcutSearch(visibleData);
+    if (category === 'powertoys' && !showPowerToys) category = 'all';
+    if (currentRandom && !showPowerToys && currentRandom.category === 'powertoys') {
+      currentRandom = undefined;
+    }
+    showPowerToysInput.checked = showPowerToys;
+    updateFooter();
+    renderChips();
+    renderResults();
   }
 
   async function copyShortcut(shortcut: Shortcut): Promise<void> {
@@ -330,6 +360,13 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
     if (options.mode === 'popup') window.close();
   });
 
+  showPowerToysInput.addEventListener('change', () => {
+    showPowerToys = showPowerToysInput.checked;
+    void setShowPowerToys(showPowerToys);
+    applyVisibility();
+    if (!currentRandom) void chooseRandom();
+  });
+
   document.addEventListener('keydown', (event) => {
     if (event.key === '/' && document.activeElement !== input) {
       event.preventDefault();
@@ -360,11 +397,13 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
     }
   });
 
-  renderChips();
-  renderResults();
+  applyVisibility();
   void (async () => {
+    showPowerToys = await getShowPowerToys();
+    applyVisibility();
     const previousId = await getLastRandomId();
-    await chooseRandom(previousId);
+    const previous = visibleData.shortcuts.find((shortcut) => shortcut.id === previousId);
+    await chooseRandom(previous?.id);
   })();
 
   if (options.mode === 'popup') {

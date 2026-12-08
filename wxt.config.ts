@@ -7,8 +7,8 @@ export default defineConfig({
     name: 'Win Keys — Windows 11 Shortcut Guide',
     short_name: 'Win Keys',
     description:
-      'Search Windows 11 keyboard shortcuts instantly, with a random shortcut every time you open the popup.',
-    version: '1.1.3',
+      'Search Windows 11 and PowerToys keyboard shortcuts instantly, with a random pick every time you open the popup.',
+    version: '1.2.0',
     permissions: ['storage', 'clipboardWrite'],
     icons: {
       16: 'icons/icon-16.png',

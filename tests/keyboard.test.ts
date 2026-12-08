@@ -10,6 +10,8 @@ describe('keyboard labels', () => {
     expect(labelForKey('left')).toBe('←');
     expect(labelForKey('prtscn')).toBe('PrtScn');
     expect(labelForKey('pageup')).toBe('Page Up');
+    expect(labelForKey('question')).toBe('?');
+    expect(labelForKey('backtick')).toBe('`');
   });
 
   it('keeps letters, digits, and function keys intact', () => {

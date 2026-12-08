@@ -97,11 +97,58 @@ const ALIASES: Record<string, string> = {
   snipping: 'snipping',
   screenshot: 'screenshot',
   capture: 'screenshot',
+  powertoys: 'powertoys',
+  'power toys': 'powertoys',
+  pt: 'powertoys',
+  fancyzones: 'fancyzones',
+  'fancy zones': 'fancyzones',
+  zones: 'fancyzones',
+  advancedpaste: 'advancedpaste',
+  'advanced paste': 'advancedpaste',
+  alwaysontop: 'alwaysontop',
+  'always on top': 'alwaysontop',
+  colorpicker: 'colorpicker',
+  'color picker': 'colorpicker',
+  commandpalette: 'commandpalette',
+  'command palette': 'commandpalette',
+  cmdpal: 'commandpalette',
+  cropandlock: 'cropandlock',
+  'crop and lock': 'cropandlock',
+  findmymouse: 'findmymouse',
+  'find my mouse': 'findmymouse',
+  mousehighlighter: 'mousehighlighter',
+  'mouse highlighter': 'mousehighlighter',
+  glidingcursor: 'glidingcursor',
+  'gliding cursor': 'glidingcursor',
+  quickaccent: 'quickaccent',
+  'quick accent': 'quickaccent',
+  screenruler: 'screenruler',
+  'screen ruler': 'screenruler',
+  shortcutguide: 'shortcutguide',
+  'shortcut guide': 'shortcutguide',
+  textextractor: 'textextractor',
+  'text extractor': 'textextractor',
+  windowhopper: 'windowhopper',
+  'window hopper': 'windowhopper',
+  zoomit: 'zoomit',
+  demotype: 'demotype',
+  livezoom: 'livezoom',
+  'live zoom': 'livezoom',
 };
 
 export function normalizeToken(raw: string): string {
   const token = raw.trim().toLowerCase();
   return ALIASES[token] ?? token;
+}
+
+/** Return a copy of the data with PowerToys entries removed when the toggle is off. */
+export function filterShortcuts(data: ShortcutData, showPowerToys: boolean): ShortcutData {
+  if (showPowerToys) return data;
+  return {
+    ...data,
+    categories: data.categories.filter((category) => category.id !== 'powertoys'),
+    shortcuts: data.shortcuts.filter((shortcut) => shortcut.category !== 'powertoys'),
+  };
 }
 
 const SYMBOL_CHARS = /([⊞↑↓←→.,;:()\[\]\/\\\-])/gu;
@@ -125,6 +172,8 @@ interface SearchDoc {
   descriptionTokens: string[];
   context: string;
   contextTokens: string[];
+  app: string;
+  appTokens: string[];
   categoryToken: string;
   categoryLabel: string;
 }
@@ -145,6 +194,7 @@ function cleanProse(value: string): string {
 
 function buildDoc(shortcut: Shortcut, categoryLabel: string): SearchDoc {
   const keys = shortcut.keys.join(' ');
+  const app = shortcut.app ?? '';
   return {
     shortcut,
     action: shortcut.action.toLowerCase(),
@@ -156,6 +206,8 @@ function buildDoc(shortcut: Shortcut, categoryLabel: string): SearchDoc {
     descriptionTokens: uniqueTokens([cleanProse(shortcut.description)]),
     context: shortcut.context.toLowerCase(),
     contextTokens: uniqueTokens([shortcut.context]),
+    app: app.toLowerCase(),
+    appTokens: uniqueTokens(app ? [app] : []),
     categoryToken: normalizeToken(shortcut.category),
     categoryLabel: categoryLabel.toLowerCase(),
   };
@@ -176,6 +228,10 @@ function bestTokenScore(token: string, doc: SearchDoc): number {
   if (exact(doc.contextTokens)) score = Math.max(score, 9);
   else if (doc.contextTokens.some(startsWith)) score = Math.max(score, 5);
   else if (token.length > 1 && doc.context.includes(token)) score = Math.max(score, 2);
+
+  if (exact(doc.appTokens)) score = Math.max(score, 10);
+  else if (doc.appTokens.some(startsWith)) score = Math.max(score, 6);
+  else if (token.length > 1 && doc.app.includes(token)) score = Math.max(score, 3);
 
   if (exact(doc.keyTokens)) score = Math.max(score, 9);
   else if (doc.keyTokens.some(startsWith)) score = Math.max(score, 5);

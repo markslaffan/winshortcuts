@@ -3,12 +3,28 @@
     "windows": "11",
     "source": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
     "published": "2026-12-03",
-    "note": "Descriptions are condensed and rephrased from Microsoft documentation. Shortcuts can vary by app, keyboard layout, language, Windows version, and user settings.",
+    "note": "Descriptions are condensed and rephrased from Microsoft documentation. Shortcuts can vary by app, keyboard layout, language, Windows version, user settings, and PowerToys configuration. PowerToys shortcuts require Microsoft PowerToys to be installed and the relevant utility to be enabled.",
     "sources": [
       "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
       "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility",
       "https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-record-your-screen-with-xbox-game-bar",
-      "https://support.microsoft.com/en-us/accessibility/windows/magnifier/magnifier-keyboard-shortcuts-and-touch-gestures"
+      "https://support.microsoft.com/en-us/accessibility/windows/magnifier/magnifier-keyboard-shortcuts-and-touch-gestures",
+      "https://learn.microsoft.com/en-us/windows/powertoys/advanced-paste",
+      "https://learn.microsoft.com/en-us/windows/powertoys/always-on-top",
+      "https://learn.microsoft.com/en-us/windows/powertoys/color-picker",
+      "https://learn.microsoft.com/en-us/windows/powertoys/command-palette/overview",
+      "https://learn.microsoft.com/en-us/windows/powertoys/crop-and-lock",
+      "https://learn.microsoft.com/en-us/windows/powertoys/fancyzones",
+      "https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities",
+      "https://learn.microsoft.com/en-us/windows/powertoys/peek",
+      "https://learn.microsoft.com/en-us/windows/powertoys/run",
+      "https://learn.microsoft.com/en-us/windows/powertoys/quick-accent",
+      "https://learn.microsoft.com/en-us/windows/powertoys/screen-ruler",
+      "https://learn.microsoft.com/en-us/windows/powertoys/shortcut-guide",
+      "https://learn.microsoft.com/en-us/windows/powertoys/text-extractor",
+      "https://learn.microsoft.com/en-us/windows/powertoys/window-hopper",
+      "https://learn.microsoft.com/en-us/windows/powertoys/workspaces",
+      "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
     ]
   },
   "categories": [
@@ -51,6 +67,10 @@
     {
       "id": "security-power",
       "label": "Security & Power"
+    },
+    {
+      "id": "powertoys",
+      "label": "PowerToys"
     }
   ],
   "shortcuts": [
@@ -3206,6 +3226,1510 @@
       ],
       "sources": [
         "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+      ]
+    },
+    {
+      "id": "pt-advanced-paste-open",
+      "action": "Open Advanced Paste window",
+      "keys": [
+        "win",
+        "shift",
+        "v"
+      ],
+      "category": "powertoys",
+      "description": "Open the Advanced Paste window to choose a paste format or action.",
+      "context": "PowerToys",
+      "app": "Advanced Paste",
+      "keywords": [
+        "powertoys",
+        "advanced paste",
+        "advancedpaste",
+        "clipboard",
+        "paste",
+        "format"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/advanced-paste"
+      ]
+    },
+    {
+      "id": "pt-advanced-paste-plain-text",
+      "action": "Paste as plain text directly",
+      "keys": [
+        "ctrl",
+        "win",
+        "alt",
+        "v"
+      ],
+      "category": "powertoys",
+      "description": "Paste clipboard content as plain text without opening the Advanced Paste window.",
+      "context": "PowerToys",
+      "app": "Advanced Paste",
+      "keywords": [
+        "powertoys",
+        "advanced paste",
+        "advancedpaste",
+        "clipboard",
+        "paste",
+        "plain text",
+        "unformatted"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/advanced-paste"
+      ]
+    },
+    {
+      "id": "pt-always-on-top-toggle",
+      "action": "Pin or unpin window on top",
+      "keys": [
+        "win",
+        "ctrl",
+        "t"
+      ],
+      "category": "powertoys",
+      "description": "Pin the active window above other windows; press again to unpin it.",
+      "context": "PowerToys",
+      "app": "Always On Top",
+      "keywords": [
+        "powertoys",
+        "always on top",
+        "alwaysontop",
+        "pin",
+        "topmost",
+        "window"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/always-on-top"
+      ]
+    },
+    {
+      "id": "pt-color-picker-activate",
+      "action": "Activate Color Picker",
+      "keys": [
+        "win",
+        "shift",
+        "c"
+      ],
+      "category": "powertoys",
+      "description": "Activate Color Picker to sample a color from anywhere on the screen.",
+      "context": "PowerToys",
+      "app": "Color Picker",
+      "keywords": [
+        "powertoys",
+        "color picker",
+        "colorpicker",
+        "color",
+        "hex",
+        "sample",
+        "eyedropper"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings. Activation behavior (editor first or pick first) is configurable.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/color-picker"
+      ]
+    },
+    {
+      "id": "pt-command-palette-open",
+      "action": "Open Command Palette",
+      "keys": [
+        "win",
+        "alt",
+        "space"
+      ],
+      "category": "powertoys",
+      "description": "Open Command Palette to launch apps, run commands, and search files.",
+      "context": "PowerToys",
+      "app": "Command Palette",
+      "keywords": [
+        "powertoys",
+        "command palette",
+        "commandpalette",
+        "cmdpal",
+        "launcher",
+        "commands",
+        "search"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/command-palette/overview"
+      ]
+    },
+    {
+      "id": "pt-command-palette-run-admin",
+      "action": "Run selected result as administrator",
+      "keys": [
+        "ctrl",
+        "shift",
+        "enter"
+      ],
+      "category": "powertoys",
+      "description": "Run the selected Command Palette result with administrator privileges.",
+      "context": "PowerToys",
+      "app": "Command Palette",
+      "keywords": [
+        "powertoys",
+        "command palette",
+        "commandpalette",
+        "cmdpal",
+        "admin",
+        "elevated",
+        "run"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings. Available for supported results such as Run, Windows Terminal, PowerToys, bookmarks, and files.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/command-palette/overview"
+      ]
+    },
+    {
+      "id": "pt-command-palette-select-item",
+      "action": "Run visible list item by number",
+      "keys": [
+        "alt",
+        "1"
+      ],
+      "category": "powertoys",
+      "description": "Run the corresponding visible list item, counted from the top.",
+      "context": "PowerToys",
+      "app": "Command Palette",
+      "keywords": [
+        "powertoys",
+        "command palette",
+        "commandpalette",
+        "cmdpal",
+        "list",
+        "number",
+        "run"
+      ],
+      "notes": "Represents Alt+1 through Alt+9. Alt+number behavior can be changed in Command Palette settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/command-palette/overview"
+      ]
+    },
+    {
+      "id": "pt-command-palette-select-item-no-run",
+      "action": "Select visible list item without running",
+      "keys": [
+        "alt",
+        "shift",
+        "1"
+      ],
+      "category": "powertoys",
+      "description": "Select the corresponding visible list item without running it.",
+      "context": "PowerToys",
+      "app": "Command Palette",
+      "keywords": [
+        "powertoys",
+        "command palette",
+        "commandpalette",
+        "cmdpal",
+        "list",
+        "number",
+        "select"
+      ],
+      "notes": "Represents Alt+Shift+1 through Alt+Shift+9.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/command-palette/overview"
+      ]
+    },
+    {
+      "id": "pt-crop-and-lock-thumbnail",
+      "action": "Crop window into a thumbnail",
+      "keys": [
+        "win",
+        "ctrl",
+        "shift",
+        "t"
+      ],
+      "category": "powertoys",
+      "description": "Select an area of the focused window to create a live thumbnail window.",
+      "context": "PowerToys",
+      "app": "Crop And Lock",
+      "keywords": [
+        "powertoys",
+        "crop and lock",
+        "cropandlock",
+        "crop",
+        "thumbnail",
+        "window"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/crop-and-lock"
+      ]
+    },
+    {
+      "id": "pt-crop-and-lock-reparent",
+      "action": "Crop and reparent window",
+      "keys": [
+        "win",
+        "ctrl",
+        "shift",
+        "r"
+      ],
+      "category": "powertoys",
+      "description": "Select an area of the focused window and control the app through the cropped window.",
+      "context": "PowerToys",
+      "app": "Crop And Lock",
+      "keywords": [
+        "powertoys",
+        "crop and lock",
+        "cropandlock",
+        "crop",
+        "reparent",
+        "window"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings. Some apps do not work well in reparent mode; thumbnail mode has broader compatibility.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/crop-and-lock"
+      ]
+    },
+    {
+      "id": "pt-fancyzones-editor",
+      "action": "Open FancyZones layout editor",
+      "keys": [
+        "win",
+        "shift",
+        "backtick"
+      ],
+      "category": "powertoys",
+      "description": "Open the FancyZones layout editor to create or assign window layouts.",
+      "context": "PowerToys",
+      "app": "FancyZones",
+      "keywords": [
+        "powertoys",
+        "fancyzones",
+        "fancy zones",
+        "zones",
+        "layout",
+        "editor",
+        "snap"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/fancyzones"
+      ]
+    },
+    {
+      "id": "pt-fancyzones-move-zone",
+      "action": "Move window between zones",
+      "keys": [
+        "win",
+        "left"
+      ],
+      "category": "powertoys",
+      "description": "Move the focused window to the next zone in the current layout.",
+      "context": "PowerToys",
+      "app": "FancyZones",
+      "keywords": [
+        "powertoys",
+        "fancyzones",
+        "fancy zones",
+        "zones",
+        "snap",
+        "move",
+        "window"
+      ],
+      "also": "win right",
+      "notes": "Default Windows Snap override only when enabled in FancyZones settings; behavior depends on zone-index or relative-position mode.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/fancyzones"
+      ]
+    },
+    {
+      "id": "pt-fancyzones-move-zone-relative",
+      "action": "Move window between zones by relative position",
+      "keys": [
+        "win",
+        "up"
+      ],
+      "category": "powertoys",
+      "description": "Move the focused window between zones in all four directions using arrow keys.",
+      "context": "PowerToys",
+      "app": "FancyZones",
+      "keywords": [
+        "powertoys",
+        "fancyzones",
+        "fancy zones",
+        "zones",
+        "snap",
+        "relative position",
+        "window"
+      ],
+      "also": "win right win down win left",
+      "notes": "Requires Override Windows Snap hotkeys and Relative position in FancyZones settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/fancyzones"
+      ]
+    },
+    {
+      "id": "pt-fancyzones-cycle-same-zone",
+      "action": "Cycle windows in the same zone",
+      "keys": [
+        "win",
+        "pageup"
+      ],
+      "category": "powertoys",
+      "description": "Cycle between windows snapped to the same FancyZones zone.",
+      "context": "PowerToys",
+      "app": "FancyZones",
+      "keywords": [
+        "powertoys",
+        "fancyzones",
+        "fancy zones",
+        "zones",
+        "cycle",
+        "window",
+        "same zone"
+      ],
+      "also": "win pagedown",
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/fancyzones"
+      ]
+    },
+    {
+      "id": "pt-fancyzones-quick-layout",
+      "action": "Apply custom layout by number",
+      "keys": [
+        "win",
+        "ctrl",
+        "alt",
+        "1"
+      ],
+      "category": "powertoys",
+      "description": "Quickly apply a custom FancyZones layout assigned to a number.",
+      "context": "PowerToys",
+      "app": "FancyZones",
+      "keywords": [
+        "powertoys",
+        "fancyzones",
+        "fancy zones",
+        "zones",
+        "layout",
+        "quick switch",
+        "number"
+      ],
+      "notes": "Represents Win+Ctrl+Alt+0 through 9. Assign the number to a layout in the editor first.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/fancyzones"
+      ]
+    },
+    {
+      "id": "pt-fancyzones-rotate-monitors",
+      "action": "Rotate windows across monitors",
+      "keys": [
+        "alt",
+        "x"
+      ],
+      "category": "powertoys",
+      "description": "Hold the rotation shortcut, then press Left or Right to move windows between monitors.",
+      "context": "PowerToys",
+      "app": "FancyZones",
+      "keywords": [
+        "powertoys",
+        "fancyzones",
+        "fancy zones",
+        "zones",
+        "rotate",
+        "monitors",
+        "window"
+      ],
+      "notes": "Default rotation-mode shortcut is Alt+X (hold it, then press an arrow). Requires Rotate windows across monitors in FancyZones settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/fancyzones"
+      ]
+    },
+    {
+      "id": "pt-find-my-mouse-activate",
+      "action": "Find my mouse",
+      "keys": [
+        "ctrl",
+        "ctrl"
+      ],
+      "category": "powertoys",
+      "description": "Show a spotlight around the mouse pointer to help locate it.",
+      "context": "PowerToys",
+      "app": "Find My Mouse",
+      "keywords": [
+        "powertoys",
+        "find my mouse",
+        "findmymouse",
+        "mouse utilities",
+        "pointer",
+        "spotlight",
+        "locate"
+      ],
+      "notes": "Default activation is pressing Left Ctrl twice. Right Ctrl twice, shake mouse, or a custom shortcut can be configured.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities"
+      ]
+    },
+    {
+      "id": "pt-mouse-highlighter-toggle",
+      "action": "Toggle Mouse Highlighter",
+      "keys": [
+        "win",
+        "shift",
+        "h"
+      ],
+      "category": "powertoys",
+      "description": "Turn visual indicators for mouse clicks on or off.",
+      "context": "PowerToys",
+      "app": "Mouse Highlighter",
+      "keywords": [
+        "powertoys",
+        "mouse highlighter",
+        "mousehighlighter",
+        "mouse utilities",
+        "click",
+        "highlight"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities"
+      ]
+    },
+    {
+      "id": "pt-mouse-pointer-crosshairs-gliding-cursor",
+      "action": "Toggle gliding cursor",
+      "keys": [
+        "win",
+        "alt",
+        "period"
+      ],
+      "category": "powertoys",
+      "description": "Activate the gliding cursor to control the pointer with guided horizontal and vertical lines.",
+      "context": "PowerToys",
+      "app": "Mouse Pointer Crosshairs",
+      "keywords": [
+        "powertoys",
+        "mouse pointer crosshairs",
+        "gliding cursor",
+        "glidingcursor",
+        "mouse utilities",
+        "pointer"
+      ],
+      "notes": "Escape or a mouse click cancels gliding cursor mode.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities"
+      ]
+    },
+    {
+      "id": "pt-peek-toggle",
+      "action": "Preview selected file",
+      "keys": [
+        "space"
+      ],
+      "category": "powertoys",
+      "description": "Open or close Peek for the selected file in File Explorer.",
+      "context": "PowerToys",
+      "app": "Peek",
+      "keywords": [
+        "powertoys",
+        "peek",
+        "preview",
+        "file explorer",
+        "file",
+        "space"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings. Space became the default in PowerToys 0.95.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/peek"
+      ]
+    },
+    {
+      "id": "pt-peek-next-file",
+      "action": "Move to next or previous preview item",
+      "keys": [
+        "alt",
+        "right"
+      ],
+      "category": "powertoys",
+      "description": "Move to the next or previous file while previewing in Peek.",
+      "context": "PowerToys",
+      "app": "Peek",
+      "keywords": [
+        "powertoys",
+        "peek",
+        "preview",
+        "next",
+        "previous",
+        "file"
+      ],
+      "also": "alt left",
+      "notes": "Arrow keys also navigate files or scroll content depending on the preview type.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/peek"
+      ]
+    },
+    {
+      "id": "pt-peek-close",
+      "action": "Close Peek",
+      "keys": [
+        "esc"
+      ],
+      "category": "powertoys",
+      "description": "Close the Peek preview window.",
+      "context": "PowerToys",
+      "app": "Peek",
+      "keywords": [
+        "powertoys",
+        "peek",
+        "preview",
+        "close",
+        "dismiss"
+      ],
+      "also": "ctrl w",
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/peek"
+      ]
+    },
+    {
+      "id": "pt-peek-open-file",
+      "action": "Open previewed file",
+      "keys": [
+        "enter"
+      ],
+      "category": "powertoys",
+      "description": "Open the currently previewed file in its default program.",
+      "context": "PowerToys",
+      "app": "Peek",
+      "keywords": [
+        "powertoys",
+        "peek",
+        "preview",
+        "open",
+        "file",
+        "default app"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/peek"
+      ]
+    },
+    {
+      "id": "pt-peek-delete",
+      "action": "Delete previewed file",
+      "keys": [
+        "delete"
+      ],
+      "category": "powertoys",
+      "description": "Move the currently previewed file to the Recycle Bin.",
+      "context": "PowerToys",
+      "app": "Peek",
+      "keywords": [
+        "powertoys",
+        "peek",
+        "preview",
+        "delete",
+        "recycle bin",
+        "file"
+      ],
+      "notes": "Files only, not folders. Confirmation depends on Peek settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/peek"
+      ]
+    },
+    {
+      "id": "pt-run-open",
+      "action": "Open PowerToys Run",
+      "keys": [
+        "alt",
+        "space"
+      ],
+      "category": "powertoys",
+      "description": "Open or hide the PowerToys Run quick launcher.",
+      "context": "PowerToys",
+      "app": "PowerToys Run",
+      "keywords": [
+        "powertoys",
+        "powertoys run",
+        "run",
+        "launcher",
+        "quick launch",
+        "search"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/run"
+      ]
+    },
+    {
+      "id": "pt-run-close",
+      "action": "Hide PowerToys Run",
+      "keys": [
+        "esc"
+      ],
+      "category": "powertoys",
+      "description": "Close the PowerToys Run launcher.",
+      "context": "PowerToys",
+      "app": "PowerToys Run",
+      "keywords": [
+        "powertoys",
+        "powertoys run",
+        "run",
+        "close",
+        "dismiss",
+        "hide"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/run"
+      ]
+    },
+    {
+      "id": "pt-run-admin",
+      "action": "Open selected app as administrator",
+      "keys": [
+        "ctrl",
+        "shift",
+        "enter"
+      ],
+      "category": "powertoys",
+      "description": "Run the selected application with administrator privileges.",
+      "context": "PowerToys",
+      "app": "PowerToys Run",
+      "keywords": [
+        "powertoys",
+        "powertoys run",
+        "run",
+        "admin",
+        "elevated",
+        "application"
+      ],
+      "notes": "Only applies to application results.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/run"
+      ]
+    },
+    {
+      "id": "pt-run-other-user",
+      "action": "Open selected app as different user",
+      "keys": [
+        "ctrl",
+        "shift",
+        "u"
+      ],
+      "category": "powertoys",
+      "description": "Run the selected application as a different user.",
+      "context": "PowerToys",
+      "app": "PowerToys Run",
+      "keywords": [
+        "powertoys",
+        "powertoys run",
+        "run",
+        "different user",
+        "credentials",
+        "application"
+      ],
+      "notes": "Only applies to application results.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/run"
+      ]
+    },
+    {
+      "id": "pt-run-open-folder",
+      "action": "Open containing folder",
+      "keys": [
+        "ctrl",
+        "shift",
+        "e"
+      ],
+      "category": "powertoys",
+      "description": "Open the containing folder in File Explorer for the selected result.",
+      "context": "PowerToys",
+      "app": "PowerToys Run",
+      "keywords": [
+        "powertoys",
+        "powertoys run",
+        "run",
+        "containing folder",
+        "explorer",
+        "file"
+      ],
+      "notes": "Only applies to application and file results.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/run"
+      ]
+    },
+    {
+      "id": "pt-run-copy-path",
+      "action": "Copy path location",
+      "keys": [
+        "ctrl",
+        "c"
+      ],
+      "category": "powertoys",
+      "description": "Copy the path of the selected folder or file.",
+      "context": "PowerToys",
+      "app": "PowerToys Run",
+      "keywords": [
+        "powertoys",
+        "powertoys run",
+        "run",
+        "copy",
+        "path",
+        "file",
+        "folder"
+      ],
+      "notes": "Only applies to folder and file results.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/run"
+      ]
+    },
+    {
+      "id": "pt-run-navigate",
+      "action": "Navigate results and context buttons",
+      "keys": [
+        "tab"
+      ],
+      "category": "powertoys",
+      "description": "Move through search results and context menu buttons in PowerToys Run.",
+      "context": "PowerToys",
+      "app": "PowerToys Run",
+      "keywords": [
+        "powertoys",
+        "powertoys run",
+        "run",
+        "tab",
+        "navigate",
+        "results"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/run"
+      ]
+    },
+    {
+      "id": "pt-quick-accent-activate",
+      "action": "Open accented character picker",
+      "keys": [
+        "space"
+      ],
+      "category": "powertoys",
+      "description": "Hold a base letter, then press the activation key to choose an accented character.",
+      "context": "PowerToys",
+      "app": "Quick Accent",
+      "keywords": [
+        "powertoys",
+        "quick accent",
+        "quickaccent",
+        "accent",
+        "accented",
+        "character",
+        "unicode",
+        "type"
+      ],
+      "notes": "Default activation keys are Space or Left/Right arrow. Hold the base letter first, then press the activation key; the picker opens after the input delay (default 300 ms).",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/quick-accent"
+      ]
+    },
+    {
+      "id": "pt-screen-ruler-activate",
+      "action": "Activate Screen Ruler",
+      "keys": [
+        "win",
+        "ctrl",
+        "shift",
+        "m"
+      ],
+      "category": "powertoys",
+      "description": "Open Screen Ruler to measure pixels on the screen.",
+      "context": "PowerToys",
+      "app": "Screen Ruler",
+      "keywords": [
+        "powertoys",
+        "screen ruler",
+        "screenruler",
+        "measure",
+        "pixels",
+        "ruler"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/screen-ruler"
+      ]
+    },
+    {
+      "id": "pt-screen-ruler-mode-bounds",
+      "action": "Select Screen Ruler bounds mode",
+      "keys": [
+        "ctrl",
+        "1"
+      ],
+      "category": "powertoys",
+      "description": "Select the bounding-box measurement mode in Screen Ruler.",
+      "context": "PowerToys",
+      "app": "Screen Ruler",
+      "keywords": [
+        "powertoys",
+        "screen ruler",
+        "screenruler",
+        "bounds",
+        "measure",
+        "mode"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/screen-ruler"
+      ]
+    },
+    {
+      "id": "pt-screen-ruler-mode-spacing",
+      "action": "Select Screen Ruler spacing mode",
+      "keys": [
+        "ctrl",
+        "2"
+      ],
+      "category": "powertoys",
+      "description": "Measure horizontal and vertical spacing at the same time.",
+      "context": "PowerToys",
+      "app": "Screen Ruler",
+      "keywords": [
+        "powertoys",
+        "screen ruler",
+        "screenruler",
+        "spacing",
+        "measure",
+        "mode"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/screen-ruler"
+      ]
+    },
+    {
+      "id": "pt-screen-ruler-mode-horizontal",
+      "action": "Select Screen Ruler horizontal mode",
+      "keys": [
+        "ctrl",
+        "3"
+      ],
+      "category": "powertoys",
+      "description": "Measure only horizontal spacing in Screen Ruler.",
+      "context": "PowerToys",
+      "app": "Screen Ruler",
+      "keywords": [
+        "powertoys",
+        "screen ruler",
+        "screenruler",
+        "horizontal",
+        "measure",
+        "mode"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/screen-ruler"
+      ]
+    },
+    {
+      "id": "pt-screen-ruler-mode-vertical",
+      "action": "Select Screen Ruler vertical mode",
+      "keys": [
+        "ctrl",
+        "4"
+      ],
+      "category": "powertoys",
+      "description": "Measure only vertical spacing in Screen Ruler.",
+      "context": "PowerToys",
+      "app": "Screen Ruler",
+      "keywords": [
+        "powertoys",
+        "screen ruler",
+        "screenruler",
+        "vertical",
+        "measure",
+        "mode"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/screen-ruler"
+      ]
+    },
+    {
+      "id": "pt-screen-ruler-close",
+      "action": "Close Screen Ruler",
+      "keys": [
+        "esc"
+      ],
+      "category": "powertoys",
+      "description": "Cancel the current measurement and close Screen Ruler.",
+      "context": "PowerToys",
+      "app": "Screen Ruler",
+      "keywords": [
+        "powertoys",
+        "screen ruler",
+        "screenruler",
+        "close",
+        "cancel",
+        "measure"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/screen-ruler"
+      ]
+    },
+    {
+      "id": "pt-shortcut-guide-open",
+      "action": "Open Shortcut Guide",
+      "keys": [
+        "win",
+        "shift",
+        "question"
+      ],
+      "category": "powertoys",
+      "description": "Open Shortcut Guide to view shortcuts for the current app and Windows.",
+      "context": "PowerToys",
+      "app": "Shortcut Guide",
+      "keywords": [
+        "powertoys",
+        "shortcut guide",
+        "shortcutguide",
+        "help",
+        "reference",
+        "shortcuts"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings. Default activation is Win+Shift+? (shown as ? on US keyboards). Holding the Windows key is also configurable.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/shortcut-guide"
+      ]
+    },
+    {
+      "id": "pt-shortcut-guide-search",
+      "action": "Focus Shortcut Guide search",
+      "keys": [
+        "ctrl",
+        "f"
+      ],
+      "category": "powertoys",
+      "description": "Move focus to the search box in the Shortcut Guide window.",
+      "context": "PowerToys",
+      "app": "Shortcut Guide",
+      "keywords": [
+        "powertoys",
+        "shortcut guide",
+        "shortcutguide",
+        "search",
+        "find",
+        "filter"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/shortcut-guide"
+      ]
+    },
+    {
+      "id": "pt-shortcut-guide-close",
+      "action": "Close Shortcut Guide",
+      "keys": [
+        "esc"
+      ],
+      "category": "powertoys",
+      "description": "Clear an active search, or close Shortcut Guide when search is empty.",
+      "context": "PowerToys",
+      "app": "Shortcut Guide",
+      "keywords": [
+        "powertoys",
+        "shortcut guide",
+        "shortcutguide",
+        "close",
+        "dismiss",
+        "clear"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/shortcut-guide"
+      ]
+    },
+    {
+      "id": "pt-text-extractor-activate",
+      "action": "Extract text from screen",
+      "keys": [
+        "win",
+        "shift",
+        "t"
+      ],
+      "category": "powertoys",
+      "description": "Activate Text Extractor to select a screen region and copy recognized text.",
+      "context": "PowerToys",
+      "app": "Text Extractor",
+      "keywords": [
+        "powertoys",
+        "text extractor",
+        "textextractor",
+        "ocr",
+        "text",
+        "capture",
+        "copy"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/text-extractor"
+      ]
+    },
+    {
+      "id": "pt-window-hopper-next",
+      "action": "Next window of focused app",
+      "keys": [
+        "alt",
+        "backtick"
+      ],
+      "category": "powertoys",
+      "description": "Cycle forward through windows belonging to the currently focused app.",
+      "context": "PowerToys",
+      "app": "Window Hopper",
+      "keywords": [
+        "powertoys",
+        "window hopper",
+        "windowhopper",
+        "window",
+        "cycle",
+        "next",
+        "app"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings. Hold Alt and press the backtick key repeatedly, then release Alt to switch.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/window-hopper"
+      ]
+    },
+    {
+      "id": "pt-window-hopper-previous",
+      "action": "Previous window of focused app",
+      "keys": [
+        "shift",
+        "alt",
+        "backtick"
+      ],
+      "category": "powertoys",
+      "description": "Cycle backward through windows belonging to the currently focused app.",
+      "context": "PowerToys",
+      "app": "Window Hopper",
+      "keywords": [
+        "powertoys",
+        "window hopper",
+        "windowhopper",
+        "window",
+        "cycle",
+        "previous",
+        "app"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/window-hopper"
+      ]
+    },
+    {
+      "id": "pt-workspaces-editor",
+      "action": "Open Workspaces editor",
+      "keys": [
+        "win",
+        "ctrl",
+        "backtick"
+      ],
+      "category": "powertoys",
+      "description": "Open the Workspaces editor to capture or launch desktop layouts.",
+      "context": "PowerToys",
+      "app": "Workspaces",
+      "keywords": [
+        "powertoys",
+        "workspaces",
+        "workspace",
+        "layout",
+        "editor",
+        "launch"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/workspaces"
+      ]
+    },
+    {
+      "id": "pt-zoomit-zoom",
+      "action": "Toggle zoom",
+      "keys": [
+        "ctrl",
+        "1"
+      ],
+      "category": "powertoys",
+      "description": "Toggle ZoomIt screen zoom on or off.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "zoom",
+        "zoom in",
+        "magnify"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-draw",
+      "action": "Draw without zoom",
+      "keys": [
+        "ctrl",
+        "2"
+      ],
+      "category": "powertoys",
+      "description": "Enter ZoomIt drawing mode without zooming.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "draw",
+        "annotate",
+        "markup"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-break",
+      "action": "Start break timer",
+      "keys": [
+        "ctrl",
+        "3"
+      ],
+      "category": "powertoys",
+      "description": "Start the ZoomIt break timer.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "break",
+        "timer",
+        "rest"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-live-zoom",
+      "action": "Toggle live zoom",
+      "keys": [
+        "ctrl",
+        "4"
+      ],
+      "category": "powertoys",
+      "description": "Toggle ZoomIt live zoom on or off.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "live zoom",
+        "livezoom",
+        "magnify"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-record",
+      "action": "Toggle recording",
+      "keys": [
+        "ctrl",
+        "5"
+      ],
+      "category": "powertoys",
+      "description": "Start or stop a full-screen or zoom recording.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "record",
+        "video",
+        "capture"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-record-region",
+      "action": "Record screen region",
+      "keys": [
+        "ctrl",
+        "shift",
+        "5"
+      ],
+      "category": "powertoys",
+      "description": "Record a user-selected portion of the screen.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "record",
+        "region",
+        "video",
+        "capture"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-record-window",
+      "action": "Record window",
+      "keys": [
+        "ctrl",
+        "alt",
+        "5"
+      ],
+      "category": "powertoys",
+      "description": "Record a specific window.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "record",
+        "window",
+        "video",
+        "capture"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-snip",
+      "action": "Snip screenshot",
+      "keys": [
+        "ctrl",
+        "6"
+      ],
+      "category": "powertoys",
+      "description": "Capture a screen snip to the clipboard.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "snip",
+        "screenshot",
+        "capture"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-snip-save",
+      "action": "Save snip to file",
+      "keys": [
+        "ctrl",
+        "shift",
+        "6"
+      ],
+      "category": "powertoys",
+      "description": "Capture a screen snip and save it to a file.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "snip",
+        "screenshot",
+        "save",
+        "file"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-snip-ocr",
+      "action": "Extract text from snip",
+      "keys": [
+        "ctrl",
+        "alt",
+        "6"
+      ],
+      "category": "powertoys",
+      "description": "Copy text from the selected snip region to the clipboard.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "snip",
+        "ocr",
+        "text",
+        "capture"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-demo-type",
+      "action": "Toggle DemoType",
+      "keys": [
+        "ctrl",
+        "7"
+      ],
+      "category": "powertoys",
+      "description": "Toggle DemoType to drive scripted demo text input.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "demotype",
+        "demo",
+        "type",
+        "presentation"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-panorama",
+      "action": "Scrolling screenshot",
+      "keys": [
+        "ctrl",
+        "8"
+      ],
+      "category": "powertoys",
+      "description": "Capture a scrolling screenshot (panorama) from a selected region.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "panorama",
+        "scrolling screenshot",
+        "capture"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-panorama-save",
+      "action": "Save scrolling screenshot",
+      "keys": [
+        "ctrl",
+        "shift",
+        "8"
+      ],
+      "category": "powertoys",
+      "description": "Save a scrolling screenshot to a file.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "panorama",
+        "scrolling screenshot",
+        "save",
+        "file"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-demo-mirror",
+      "action": "Toggle DemoMirror",
+      "keys": [
+        "ctrl",
+        "9"
+      ],
+      "category": "powertoys",
+      "description": "Start or stop mirroring the full screen to a second monitor.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "demomirror",
+        "mirror",
+        "presentation",
+        "second monitor"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-demo-mirror-region",
+      "action": "Mirror screen region",
+      "keys": [
+        "ctrl",
+        "shift",
+        "9"
+      ],
+      "category": "powertoys",
+      "description": "Mirror a selected portion of the screen.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "demomirror",
+        "mirror",
+        "region",
+        "presentation"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
+      ]
+    },
+    {
+      "id": "pt-zoomit-demo-mirror-window",
+      "action": "Mirror window",
+      "keys": [
+        "ctrl",
+        "alt",
+        "9"
+      ],
+      "category": "powertoys",
+      "description": "Mirror the window under the pointer.",
+      "context": "PowerToys",
+      "app": "ZoomIt",
+      "keywords": [
+        "powertoys",
+        "zoomit",
+        "demomirror",
+        "mirror",
+        "window",
+        "presentation"
+      ],
+      "notes": "Default shortcut; customizable in PowerToys Settings.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/windows/powertoys/zoomit"
       ]
     }
   ]

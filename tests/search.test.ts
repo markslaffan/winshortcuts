@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import shortcutData from '../src/data/shortcuts.json';
-import { createShortcutSearch, tokenize } from '../src/lib/search';
+import { createShortcutSearch, filterShortcuts, tokenize } from '../src/lib/search';
 import type { ShortcutData } from '../src/types';
 
 const data: ShortcutData = {
@@ -121,16 +121,40 @@ describe('curated Windows dataset search', () => {
     expect(fullIds('text editing bold')).toContain('ctrl-b');
   });
 
+  it('finds PowerToys shortcuts by app name', () => {
+    expect(fullIds('fancyzones')).toContain('pt-fancyzones-editor');
+    expect(fullIds('powertoys run')).toContain('pt-run-open');
+    expect(fullIds('zoomit')).toContain('pt-zoomit-zoom');
+    expect(fullIds('text extractor')).toContain('pt-text-extractor-activate');
+    expect(fullIds('pt')).toContain('pt-always-on-top-toggle');
+  });
+
   it('includes source and context metadata for every shortcut', () => {
     expect(fullData.categories).toContainEqual({
       id: 'window-management',
       label: 'Window Management & Snap',
     });
+    expect(fullData.categories).toContainEqual({ id: 'powertoys', label: 'PowerToys' });
     for (const shortcut of fullData.shortcuts) {
       expect(shortcut.sources?.length).toBeGreaterThan(0);
       expect(shortcut.context).toBeTruthy();
       expect(shortcut.keys.length).toBeGreaterThan(0);
+      if (shortcut.category === 'powertoys') {
+        expect(shortcut.app).toBeTruthy();
+        expect(shortcut.description).toBeTruthy();
+        expect(shortcut.sources?.some((source) => source.includes('learn.microsoft.com'))).toBe(true);
+      }
     }
+  });
+
+  it('filters PowerToys shortcuts out when the toggle is off', () => {
+    const withoutPowerToys = filterShortcuts(fullData, false);
+    expect(withoutPowerToys.shortcuts).toHaveLength(
+      fullData.shortcuts.length - fullData.shortcuts.filter((s) => s.category === 'powertoys').length,
+    );
+    expect(withoutPowerToys.shortcuts.some((s) => s.category === 'powertoys')).toBe(false);
+    expect(withoutPowerToys.categories.some((c) => c.id === 'powertoys')).toBe(false);
+    expect(filterShortcuts(fullData, true)).toBe(fullData);
   });
 
   it('uses Windows 11 metadata and canonical key IDs', () => {

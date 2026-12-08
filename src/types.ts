@@ -8,7 +8,8 @@ export type Category =
   | 'text-editing'
   | 'accessibility'
   | 'screenshots-game-bar'
-  | 'security-power';
+  | 'security-power'
+  | 'powertoys';
 
 export interface Shortcut {
   id: string;
@@ -19,6 +20,8 @@ export interface Shortcut {
   description: string;
   /** Where the shortcut applies, such as File Explorer, Desktop, Settings, Taskbar, or Any app. */
   context: string;
+  /** Associated app or utility name, such as a PowerToys module. */
+  app?: string;
   keywords?: string[];
   /** Alternate key combination shown as a small hint. */
   also?: string;

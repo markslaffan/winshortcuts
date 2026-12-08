@@ -144,25 +144,29 @@
     <main>
       <p class="eyebrow">Win Keys</p>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective date: 3 December 2026</p>
+      <p class="updated">Effective date: 8 December 2026</p>
 
       <p class="summary">
         Win Keys is an offline keyboard shortcut reference. It does not collect, transmit, sell,
         or share personal information, browsing history, website content, clipboard contents, or
-        analytics. One small preference is stored locally on your device.
+        analytics. Two small preferences are stored locally on your device.
       </p>
 
       <h2>What Win Keys stores</h2>
-      <p>Win Keys uses the browser's extension storage to remember one preference:</p>
+      <p>Win Keys uses the browser's extension storage to remember two preferences:</p>
       <ul>
         <li>
           The ID of the last random shortcut shown, so the same shortcut is not shown twice in a
           row.
         </li>
+        <li>
+          Whether Microsoft PowerToys shortcuts are visible in the results and random picks.
+        </li>
       </ul>
       <p>
-        These values stay in <code>chrome.storage.local</code> on your device. They are not sent to
-        the developer or to any third party. Uninstalling the extension or clearing its extension
+        These values stay in extension storage (<code>chrome.storage.local</code> in Chrome and
+        <code>browser.storage.local</code> in Firefox) on your device. They are not sent to the
+        developer or to any third party. Uninstalling the extension or clearing its extension
         storage removes them.
       </p>
 

@@ -6,6 +6,7 @@ A small cross-browser extension for quickly looking up Windows 11 keyboard short
 - **Expand to tab** for a roomier, multi-column full reference.
 - Search by action, description, app context, keyword, category, key symbol (`⊞`, `←`) or key name (`win`, `ctrl`, `left`).
 - Every result shows where it applies, such as **File Explorer**, **Desktop**, **Taskbar**, or **Any app**.
+- **PowerToys shortcuts** across 18 utilities, labelled with their utility and hidden with one remembered header toggle.
 - Category filters, keyboard navigation, and one-click copy of the key combination.
 - Works **offline** — the shortcut data ships inside the extension and no network requests are made.
 - One WXT/TypeScript codebase builds for **Chrome** and **Firefox** (Manifest V3 for both).
@@ -54,7 +55,7 @@ src/
 │  ├─ search.ts               # tokenisation, aliases, scoring
 │  ├─ keyboard.ts             # canonical key ID to Windows label mapping
 │  ├─ random.ts               # random pick without immediate repeats
-│  ├─ storage.ts              # remembers last random shortcut
+│  ├─ storage.ts              # remembers last random shortcut and PowerToys toggle
 │  └─ ui.ts                   # shared UI for popup + reference tab
 ├─ styles/app.css             # light/dark theme
 └─ types.ts
@@ -65,7 +66,7 @@ tests/                        # Vitest unit tests
 
 ## Shortcut data
 
-The dataset in `src/data/shortcuts.json` is curated from Microsoft's [Keyboard shortcuts in Windows](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) reference, with additional shortcuts from [Windows keyboard shortcuts for accessibility](https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility). Descriptions are condensed and rephrased rather than copied verbatim.
+The dataset in `src/data/shortcuts.json` is curated from Microsoft's [Keyboard shortcuts in Windows](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) reference, with additional shortcuts from [Windows keyboard shortcuts for accessibility](https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility) and the documented defaults in the [Microsoft PowerToys documentation](https://learn.microsoft.com/en-us/windows/powertoys/). Descriptions are condensed and rephrased rather than copied verbatim.
 
 The categories are:
 
@@ -79,6 +80,7 @@ The categories are:
 - Accessibility
 - Screenshots & Game Bar
 - Security & Power
+- PowerToys
 
 Each record looks like:
 
@@ -97,16 +99,17 @@ Each record looks like:
 
 - `keys` stores **canonical key IDs** (`win`, `ctrl`, `alt`, `shift`, `left`, `esc`, and so on) rather than display glyphs. The UI renders them as `Win`, `Ctrl`, `←`, and similar.
 - `context` says where the shortcut applies, such as `File Explorer`, `Desktop`, `Settings`, `Taskbar`, or `Any app`; it is searchable and shown inline in results.
+- `app` optionally names the associated app or utility, such as a PowerToys module, and is shown as a badge before the description.
 - `keywords` improve search without cluttering the UI.
 - `also` records an alternate key combination shown as a small hint.
 - `sources` lists Microsoft documentation URLs supporting the shortcut; `notes` records caveats.
-- Shortcuts can vary by app, keyboard layout, language, Windows version, and user settings. The reference notes this too.
+- Shortcuts can vary by app, keyboard layout, language, Windows version, and user settings. PowerToys shortcuts also require Microsoft PowerToys to be installed with the relevant utility enabled. The reference notes this too.
 
 To update for a future Windows release, edit the JSON, adjust `meta.windows`, then run `npm test` and `npm run build`.
 
 ## Privacy & permissions
 
-- `storage` — remembers the last random shortcut so it isn't shown twice in a row.
+- `storage` — remembers the last random shortcut so it isn't shown twice in a row, and whether PowerToys shortcuts are visible. Both preferences stay on your device.
 - `clipboardWrite` — copies a shortcut when you click a result or press Enter.
 - No host permissions, analytics, remote scripts, or data collection. Firefox's `data_collection_permissions.required` is set to `["none"]`.
 - The hosted privacy policy is at <https://markslaffan.github.io/winshortcuts/privacy.html>; its source is [`docs/privacy.html`](docs/privacy.html).

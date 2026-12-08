@@ -36,6 +36,7 @@ const LABELS: Record<string, string> = {
   rightbracket: ']',
   backtick: '`',
   quote: "'",
+  question: '?',
 };
 
 export function labelForKey(key: string): string {
