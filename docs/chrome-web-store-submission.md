@@ -1,8 +1,8 @@
-# Chrome Web Store Submission — Win Keys 1.1.2
+# Chrome Web Store Submission — Win Keys 1.1.3
 
 Reference answers for the Chrome Web Store developer dashboard.
 
-**Upload file:** `.output/win-keys-1.1.2-chrome.zip`
+**Upload file:** `.output/win-keys-1.1.3-chrome.zip`
 
 ---
 

@@ -8,7 +8,7 @@ export default defineConfig({
     short_name: 'Win Keys',
     description:
       'Search Windows 11 keyboard shortcuts instantly, with a random shortcut every time you open the popup.',
-    version: '1.1.2',
+    version: '1.1.3',
     permissions: ['storage', 'clipboardWrite'],
     icons: {
       16: 'icons/icon-16.png',
@@ -30,7 +30,7 @@ export default defineConfig({
           browser_specific_settings: {
             gecko: {
               id: 'win-keys@marklaffan.dev',
-              strict_min_version: '128.0',
+              strict_min_version: '142.0',
               data_collection_permissions: { required: ['none'], optional: [] },
             },
           },

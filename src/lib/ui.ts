@@ -54,54 +54,105 @@ export function mountApp(root: HTMLElement, data: ShortcutData, options: MountOp
   let activeIndex = -1;
   let currentRandom: Shortcut | undefined;
 
-  root.innerHTML = `
-    <div class="app ${options.mode}">
-      <header class="app-header">
-        <div class="brand">
-          <span class="brand-mark" aria-hidden="true">⊞</span>
-          <div>
-            <h1>Win Keys</h1>
-            <p>Windows ${data.meta.windows} shortcuts</p>
-          </div>
-        </div>
-        <div class="header-actions">
-          ${
-            options.mode === 'popup'
-              ? '<button class="expand-btn" type="button" title="Open the full reference in a new tab">Expand ⤢</button>'
-              : ''
-          }
-        </div>
-      </header>
+  const app = element('div', `app ${options.mode}`);
 
-      <section class="random-card" id="random-card" aria-live="polite">
-        <div class="random-label"><span class="spark" aria-hidden="true">✦</span> Shortcut of the moment</div>
-        <div class="random-main">
-          <div class="random-keys" id="random-keys"></div>
-          <div class="random-text">
-            <div class="random-action" id="random-action"></div>
-            <div class="random-desc" id="random-desc"></div>
-          </div>
-          <button class="reroll-btn" id="reroll" type="button" title="Show another shortcut" aria-label="Show another shortcut">↻</button>
-        </div>
-      </section>
+  const header = element('header', 'app-header');
+  const brand = element('div', 'brand');
+  const brandMark = element('span', 'brand-mark', '⊞');
+  brandMark.setAttribute('aria-hidden', 'true');
+  const brandText = element('div');
+  brandText.append(
+    element('h1', undefined, 'Win Keys'),
+    element('p', undefined, `Windows ${data.meta.windows} shortcuts`),
+  );
+  brand.append(brandMark, brandText);
 
-      <div class="search-wrap">
-        <span class="search-glyph" aria-hidden="true">⌕</span>
-        <input id="search" type="search" placeholder="Search Windows 11 shortcuts or keys…" autocomplete="off" spellcheck="false" aria-label="Search Windows 11 shortcuts" />
-        <kbd class="search-hint" aria-hidden="true">/</kbd>
-        <button class="clear-btn" id="clear" type="button" title="Clear search" aria-label="Clear search" hidden>✕</button>
-      </div>
+  const headerActions = element('div', 'header-actions');
+  if (options.mode === 'popup') {
+    const expand = element('button', 'expand-btn', 'Expand ⤢');
+    expand.type = 'button';
+    expand.title = 'Open the full reference in a new tab';
+    headerActions.append(expand);
+  }
+  header.append(brand, headerActions);
 
-      <div class="chips" id="chips" role="tablist" aria-label="Shortcut categories"></div>
-      <div class="result-meta" id="result-meta"></div>
-      <div class="results" id="results" role="listbox" aria-label="Shortcuts"></div>
-      <footer class="app-footer">
-        <span>${data.shortcuts.length} shortcuts · Windows ${data.meta.windows}</span>
-        <a href="${data.meta.source}" target="_blank" rel="noreferrer">Microsoft reference ↗</a>
-      </footer>
-      <div class="toast" id="toast" role="status"></div>
-    </div>
-  `;
+  const randomCardEl = element('section', 'random-card');
+  randomCardEl.id = 'random-card';
+  randomCardEl.setAttribute('aria-live', 'polite');
+  const randomLabel = element('div', 'random-label');
+  const spark = element('span', 'spark', '✦');
+  spark.setAttribute('aria-hidden', 'true');
+  randomLabel.append(spark, document.createTextNode(' Shortcut of the moment'));
+  const randomMain = element('div', 'random-main');
+  const randomKeysEl = element('div', 'random-keys');
+  randomKeysEl.id = 'random-keys';
+  const randomText = element('div', 'random-text');
+  const randomActionEl = element('div', 'random-action');
+  randomActionEl.id = 'random-action';
+  const randomDescEl = element('div', 'random-desc');
+  randomDescEl.id = 'random-desc';
+  randomText.append(randomActionEl, randomDescEl);
+  const rerollBtn = element('button', 'reroll-btn', '↻');
+  rerollBtn.id = 'reroll';
+  rerollBtn.type = 'button';
+  rerollBtn.title = 'Show another shortcut';
+  rerollBtn.setAttribute('aria-label', 'Show another shortcut');
+  randomMain.append(randomKeysEl, randomText, rerollBtn);
+  randomCardEl.append(randomLabel, randomMain);
+
+  const searchWrap = element('div', 'search-wrap');
+  const searchGlyph = element('span', 'search-glyph', '⌕');
+  searchGlyph.setAttribute('aria-hidden', 'true');
+  const searchInput = element('input');
+  searchInput.id = 'search';
+  searchInput.type = 'search';
+  searchInput.placeholder = 'Search Windows 11 shortcuts or keys…';
+  searchInput.autocomplete = 'off';
+  searchInput.spellcheck = false;
+  searchInput.setAttribute('aria-label', 'Search Windows 11 shortcuts');
+  const searchHint = element('kbd', 'search-hint', '/');
+  searchHint.setAttribute('aria-hidden', 'true');
+  const clearBtn = element('button', 'clear-btn', '✕');
+  clearBtn.id = 'clear';
+  clearBtn.type = 'button';
+  clearBtn.title = 'Clear search';
+  clearBtn.setAttribute('aria-label', 'Clear search');
+  clearBtn.hidden = true;
+  searchWrap.append(searchGlyph, searchInput, searchHint, clearBtn);
+
+  const chipsEl = element('div', 'chips');
+  chipsEl.id = 'chips';
+  chipsEl.setAttribute('role', 'tablist');
+  chipsEl.setAttribute('aria-label', 'Shortcut categories');
+
+  const metaEl = element('div', 'result-meta');
+  metaEl.id = 'result-meta';
+
+  const resultsList = element('div', 'results');
+  resultsList.id = 'results';
+  resultsList.setAttribute('role', 'listbox');
+  resultsList.setAttribute('aria-label', 'Shortcuts');
+
+  const footer = element('footer', 'app-footer');
+  footer.append(
+    element(
+      'span',
+      undefined,
+      `${data.shortcuts.length} shortcuts · Windows ${data.meta.windows}`,
+    ),
+  );
+  const sourceLink = element('a', undefined, 'Microsoft reference ↗');
+  sourceLink.href = data.meta.source;
+  sourceLink.target = '_blank';
+  sourceLink.rel = 'noreferrer';
+  footer.append(sourceLink);
+
+  const toastEl = element('div', 'toast');
+  toastEl.id = 'toast';
+  toastEl.setAttribute('role', 'status');
+
+  app.append(header, randomCardEl, searchWrap, chipsEl, metaEl, resultsList, footer, toastEl);
+  root.replaceChildren(app);
 
   const byId = <T extends HTMLElement>(id: string): T => {
     const node = root.querySelector<T>(`#${id}`);
